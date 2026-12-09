@@ -1,0 +1,73 @@
+Task,Measurement_family,Model,Records,Studies,Seeds,Study_weighted_MAE,Study_weighted_R2,Scope
+log10_CR,hydrogen evolution,CatBoost,50,24,3,0.6628249795924309,-0.2859424906429991,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,hydrogen evolution,Context,50,24,3,0.6438555270730096,-0.21747502300014757,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,hydrogen evolution,Hybrid_CBXGB,50,24,3,0.7238266693367392,-0.5377798634815912,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,hydrogen evolution,Prior,50,24,3,0.8258074742177773,-1.0171249069287245,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,hydrogen evolution,RF,50,24,3,0.7676426055272657,-0.7000390723446426,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,hydrogen evolution,Ridge,50,24,3,0.790524042932741,-0.9000014676412903,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,hydrogen evolution,SelectedInnerBest,50,24,3,0.7385217018928308,-0.5877548719858671,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,hydrogen evolution,SelectedOneSE,50,24,3,0.711518884485931,-0.4971597185048801,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,hydrogen evolution,XGBoost,50,24,3,0.7286038140401833,-0.5830688934458332,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,mass loss,CatBoost,11,6,3,0.5630660387921179,-0.5166761454821224,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,mass loss,Context,11,6,3,0.43790554314025165,-0.2261224942925624,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,mass loss,Hybrid_CBXGB,11,6,3,0.5283988905965872,-0.32155308508713104,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,mass loss,Prior,11,6,3,0.9230109555655074,-2.822968657545142,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,mass loss,RF,11,6,3,0.5333888153904124,-0.5560213340868978,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,mass loss,Ridge,11,6,3,0.49801446724506543,-0.39810666481445883,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,mass loss,SelectedInnerBest,11,6,3,0.47408027857762125,-0.1368852319685462,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,mass loss,SelectedOneSE,11,6,3,0.37864512239920806,0.02778866016159509,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,mass loss,XGBoost,11,6,3,0.5145240975678583,-0.21841539583769656,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,other reported rate,CatBoost,10,4,3,0.823665422845253,-0.6376103159880008,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,other reported rate,Context,10,4,3,0.8004512336122337,-0.7460426920639861,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,other reported rate,Hybrid_CBXGB,10,4,3,0.654213822649366,-0.27818592458048325,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,other reported rate,Prior,10,4,3,0.9688287377422263,-1.2971529024897535,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,other reported rate,RF,10,4,3,0.7837799869873061,-0.3422242210050917,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,other reported rate,Ridge,10,4,3,1.0424562947899583,-1.4355452419125434,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,other reported rate,SelectedInnerBest,10,4,3,0.6590748514588497,-0.2988314630061766,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,other reported rate,SelectedOneSE,10,4,3,0.9381379274159306,-1.0465200259317669,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,other reported rate,XGBoost,10,4,3,0.6190570088223932,-0.1690231950372493,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,polarization,CatBoost,139,45,3,0.864079258065522,0.13383543848333626,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,polarization,Context,139,45,3,0.8937151857058091,0.08910770358491164,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,polarization,Hybrid_CBXGB,139,45,3,0.850628926204425,0.18771989254877472,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,polarization,Prior,139,45,3,1.0088234585914557,-0.1874712987191615,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,polarization,RF,139,45,3,0.8729969926296811,0.1605610446548026,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,polarization,Ridge,139,45,3,0.8241835230757896,0.20867589491323188,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,polarization,SelectedInnerBest,139,45,3,0.8870639808378998,0.12829999489300226,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,polarization,SelectedOneSE,139,45,3,0.8994435687393029,0.08638354987130858,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_CR,polarization,XGBoost,139,45,3,0.8539044882465027,0.19654874954242127,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,hydrogen evolution,CatBoost,18,11,3,0.3498690035559641,0.0739160815801541,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,hydrogen evolution,Context,18,11,3,0.32447473153624695,0.17414822245079029,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,hydrogen evolution,Hybrid_CBXGB,18,11,3,0.3320735666843745,0.17051589019824465,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,hydrogen evolution,Prior,18,11,3,0.9255724371240799,-3.9761463441660787,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,hydrogen evolution,RF,18,11,3,0.43798709530871544,-0.3736387903905496,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,hydrogen evolution,Ridge,18,11,3,0.5401952684049808,-1.6051712311598572,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,hydrogen evolution,SelectedInnerBest,18,11,3,0.3554115470079045,-0.012704228566020603,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,hydrogen evolution,SelectedOneSE,18,11,3,0.3598955763534935,-0.1853633393104087,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,hydrogen evolution,XGBoost,18,11,3,0.43260927095833873,-0.5038379857857785,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,mass loss,CatBoost,7,3,3,0.45735482856148385,-0.33426368694209235,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,mass loss,Context,7,3,3,0.4036247484381663,-0.21426700901249518,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,mass loss,Hybrid_CBXGB,7,3,3,0.4340831262538461,-0.2474063579364808,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,mass loss,Prior,7,3,3,1.0201367345944803,-5.83403878355772,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,mass loss,RF,7,3,3,0.5457083862427448,-1.0671575975673109,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,mass loss,Ridge,7,3,3,0.541404679683077,-1.3510660986125362,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,mass loss,SelectedInnerBest,7,3,3,0.4408159679460993,-0.2178315514497603,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,mass loss,SelectedOneSE,7,3,3,0.40327346124279173,-0.19191698077548466,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,mass loss,XGBoost,7,3,3,0.42925677413714003,-0.8090091569024732,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,other reported rate,CatBoost,2,1,3,0.28810250980322677,-2461.135149367121,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,other reported rate,Context,2,1,3,0.12542536366133183,-574.2199487327226,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,other reported rate,Hybrid_CBXGB,2,1,3,0.20424853198503667,-1281.2844516008856,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,other reported rate,Prior,2,1,3,1.015916292623312,-26220.553124036265,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,other reported rate,RF,2,1,3,0.29693720663274303,-2738.391290919279,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,other reported rate,Ridge,2,1,3,0.2668394068925492,-2563.215870841374,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,other reported rate,SelectedInnerBest,2,1,3,0.1381894070874825,-802.6216684197556,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,other reported rate,SelectedOneSE,2,1,3,0.12542536366133183,-574.2199487327226,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,other reported rate,XGBoost,2,1,3,0.1825768801003146,-945.9239553773983,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,polarization,CatBoost,80,31,3,0.9765566906039993,0.1731307620556122,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,polarization,Context,80,31,3,1.0012927425531346,0.10183799867911647,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,polarization,Hybrid_CBXGB,80,31,3,0.9951323351916143,0.16104789456470917,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,polarization,Prior,80,31,3,1.1064715746145546,-0.12893194416913914,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,polarization,RF,80,31,3,1.0503988789931697,0.044806350847939456,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,polarization,Ridge,80,31,3,0.9714334655830738,0.19037136853169698,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,polarization,SelectedInnerBest,80,31,3,1.0200410545169147,0.09720534679913177,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,polarization,SelectedOneSE,80,31,3,1.0354590078065657,0.031235196954035316,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models
+log10_RF,polarization,XGBoost,80,31,3,1.0334298743820398,0.10626428034353841,Descriptive breakdown of predictions from mixed-assay training; not separately trained endpoint models

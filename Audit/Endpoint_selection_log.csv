@@ -1,0 +1,13 @@
+Case_ID,H2_coated_Record_ID,H2_days,Selected_primary_latest_eligible,Reason
+P007_CaPCol,R00249,15.0,True,Latest documented eligible endpoint >=7 days per case; no effect-size-based time choice
+P050_DCPDPLA,R01498,21.0,True,Latest documented eligible endpoint >=7 days per case; no effect-size-based time choice
+P055_HAPLA,R01621,7.0,True,Latest documented eligible endpoint >=7 days per case; no effect-size-based time choice
+P082_CS,R02145,5.0,False,Latest documented eligible endpoint >=7 days per case; no effect-size-based time choice
+P082_CS,R02146,10.0,False,Latest documented eligible endpoint >=7 days per case; no effect-size-based time choice
+P082_CS,R02147,15.0,True,Latest documented eligible endpoint >=7 days per case; no effect-size-based time choice
+P082_CSZIF,R02148,5.0,False,Latest documented eligible endpoint >=7 days per case; no effect-size-based time choice
+P082_CSZIF,R02149,10.0,False,Latest documented eligible endpoint >=7 days per case; no effect-size-based time choice
+P082_CSZIF,R02150,15.0,True,Latest documented eligible endpoint >=7 days per case; no effect-size-based time choice
+P106_Gel,R02714,14.0,True,Latest documented eligible endpoint >=7 days per case; no effect-size-based time choice
+EXT008_MZS,N008_012,7.0,True,Latest documented eligible endpoint >=7 days per case; no effect-size-based time choice
+EXT008_MZSCe,N008_016,7.0,True,Latest documented eligible endpoint >=7 days per case; no effect-size-based time choice

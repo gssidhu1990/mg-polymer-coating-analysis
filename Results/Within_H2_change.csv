@@ -1,0 +1,3 @@
+Case_ID,Paper_ID,First_H2_day,Last_H2_day,First_H2_RF,Last_H2_RF,Last_to_first_protection,Conclusion
+P082_CS,P082,5.0,15.0,1.2692307692307692,1.3791044776119403,1.0865671641791046,Hydrogen-based relative protection increases across recorded endpoints; cross-assay discrepancy alone is not evidence of coating durability loss.
+P082_CSZIF,P082,5.0,15.0,1.5,1.68,1.1199999999999999,Hydrogen-based relative protection increases across recorded endpoints; cross-assay discrepancy alone is not evidence of coating durability loss.

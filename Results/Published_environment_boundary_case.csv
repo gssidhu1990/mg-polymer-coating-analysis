@@ -1,0 +1,2 @@
+Paper_ID,Coating,Bare_H2_mL_cm2,Coated_H2_mL_cm2,H2_RF,Coated_to_bare_H2,Days,Attribution,Higher_BSA,DOI
+EXT009,"PLA on pure Mg, 0 g/L BSA",0.25383,0.64466,0.39374243787422825,2.5397313162352755,7,"Published finding of Sun et al. (2025), not our novel result",Authors report inhibition at 3/5 g/L; absolute values not reconstructed from approximate percentages,10.1007/s12598-025-03387-8

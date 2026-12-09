@@ -1,0 +1,28 @@
+{
+  "Design": "Audit-driven retrospective development replication",
+  "Original_engine_SHA256": "744cc83c60e5689b5a8388e9d9df9dccd1726752298e24c844b45966eb59b742",
+  "Input_SHA256": "6c54967a731d9ab9ada0104acb755d06c19d4afdfd3c38b0f6b2c53e69f66d41",
+  "Seeds": [
+    42,
+    2026,
+    3407
+  ],
+  "Outer_study_folds": 5,
+  "Inner_study_folds": 3,
+  "Trees": 240,
+  "Source_corrections": "See field-specific audit; absolute source-rate ambiguity, fixed-potential currents, censored H2 and unresolved duration excluded.",
+  "Matching_update": "Raw documented porosity distinguishes bare controls",
+  "Time_update": "Unverified polarization initial-stage zeros masked to missing in model inputs",
+  "External_status": "No external evaluation of these updated procedures. Old frozen-v1 test results retained separately, unfavorable results unchanged.",
+  "Cohort_counts": {
+    "Input_rows": 574,
+    "Source_rows_after_hard_exclusions": 574,
+    "Rate_records": 210,
+    "Rate_studies": 58,
+    "Matched_records": 107,
+    "Matched_studies": 41,
+    "Distinct_bare_controls": 59,
+    "Polyol_exclusion": true,
+    "P095_exclusion": true
+  }
+}

@@ -1,0 +1,575 @@
+﻿Record_ID,Paper_ID,Has_polymer_layer,Data_tier,Measured_quantity,Reported_unit,Reported_value,Original_CR_mm_y,Recomputed_CR_mm_y,Status,Reason,Recomputed_to_original_ratio
+R00001,P001,Y,"A: text/table, verified",H2_cumulative,mL/cm2,1.19,0.193715,0.193715,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00023,P001,bare,"C: figure-read, medium confidence",H2_cumulative,ml/cm2,1.1,0.6963611111111111,0.6963611111111111,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00024,P001,bare,"C: figure-read, medium confidence",H2_cumulative,ml/cm2,2.9,0.9053561643835616,0.9053561643835616,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00025,P001,bare,"C: figure-read, medium confidence",H2_cumulative,ml/cm2,4.0,0.8363302752293578,0.8363302752293578,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00026,P001,bare,"B: figure-read, high confidence",H2_cumulative,ml/cm2,5.8,0.9441571428571428,0.9441571428571428,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00031,P001,Y,"C: figure-read, medium confidence",H2_cumulative,ml/cm2,1.0,0.1627857142857143,0.16278571428571428,consistent,Cumulative hydrogen volume divided by reported duration,0.9999999999999998
+R00036,P001,Y,"C: figure-read, medium confidence",H2_cumulative,ml/cm2,1.19,0.193715,0.193715,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00053,P002,Y,"A: text/table, verified",H2_cumulative,ml/cm2,0.15,0.0244178571428571,0.02441785714285714,consistent,Cumulative hydrogen volume divided by reported duration,1.0000000000000018
+R00054,P002,bare,"A: text/table, verified",H2_cumulative,ml/cm2,4.0,0.6511428571428571,0.6511428571428571,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00055,P002,N,"A: text/table, verified",H2_cumulative,ml/cm2,2.4,0.3906857142857142,0.39068571428571425,consistent,Cumulative hydrogen volume divided by reported duration,1.0000000000000002
+R00056,P002,Y,"A: text/table, verified",H2_cumulative,ml/cm2,0.6,0.0976714285714285,0.09767142857142856,consistent,Cumulative hydrogen volume divided by reported duration,1.0000000000000007
+R00113,P003,bare,"A: text/table, verified",icorr,A/cm2,1.954e-05,0.446489,0.44648899999999997,consistent,22.85 times current density in mA/cm2,0.9999999999999999
+R00114,P003,N,"A: text/table, verified",icorr,A/cm2,5.362e-06,0.1225217,0.1225217,consistent,22.85 times current density in mA/cm2,1.0
+R00115,P003,Y,"A: text/table, verified",icorr,A/cm2,2.26e-06,0.051641,0.051641,consistent,22.85 times current density in mA/cm2,1.0
+R00116,P003,Y,"A: text/table, verified",icorr,A/cm2,5.362e-07,0.01225217,0.012252170000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00138,P005,bare,"A: text/table, verified",icorr,A/cm2,0.00136,31.076,31.076000000000004,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00139,P005,Y,"A: text/table, verified",icorr,A/cm2,3.37e-05,0.770045,0.7700450000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00140,P005,Y,"A: text/table, verified",icorr,A/cm2,7.35e-05,1.679475,1.679475,consistent,22.85 times current density in mA/cm2,1.0
+R00176,P006,Y,"A: text/table, verified",mass_loss,mg cm-2,8.0,0.56,0.56,consistent,Cumulative area-normalized mass loss divided by duration,1.0
+R00225,P006,bare,"C: figure-read, medium confidence",mass_loss,mg cm-2,17.0,3.57,3.5700000000000003,consistent,Cumulative area-normalized mass loss divided by duration,1.0000000000000002
+R00226,P006,bare,"C: figure-read, medium confidence",mass_loss,mg cm-2,36.0,3.78,3.7800000000000002,consistent,Cumulative area-normalized mass loss divided by duration,1.0000000000000002
+R00227,P006,bare,"C: figure-read, medium confidence",mass_loss,mg cm-2,47.0,3.29,3.29,consistent,Cumulative area-normalized mass loss divided by duration,1.0
+R00229,P006,Y,"C: figure-read, medium confidence",mass_loss,mg cm-2,6.0,1.26,1.2600000000000002,consistent,Cumulative area-normalized mass loss divided by duration,1.0000000000000002
+R00230,P006,Y,"C: figure-read, medium confidence",mass_loss,mg cm-2,18.0,1.89,1.8900000000000001,consistent,Cumulative area-normalized mass loss divided by duration,1.0000000000000002
+R00231,P006,Y,"C: figure-read, medium confidence",mass_loss,mg cm-2,27.0,1.89,1.8900000000000001,consistent,Cumulative area-normalized mass loss divided by duration,1.0000000000000002
+R00233,P006,Y,"C: figure-read, medium confidence",mass_loss,mg cm-2,2.0,0.42,0.42000000000000004,consistent,Cumulative area-normalized mass loss divided by duration,1.0000000000000002
+R00234,P006,Y,"C: figure-read, medium confidence",mass_loss,mg cm-2,6.0,0.6300000000000001,0.6300000000000001,consistent,Cumulative area-normalized mass loss divided by duration,1.0
+R00235,P006,Y,"C: figure-read, medium confidence",mass_loss,mg cm-2,8.0,0.56,0.56,consistent,Cumulative area-normalized mass loss divided by duration,1.0
+R00237,P007,bare,"A: text/table, verified",icorr,uA/cm2,27.0,0.6169500000000001,0.61695,consistent,22.85 times current density in mA/cm2,0.9999999999999998
+R00239,P007,N,"A: text/table, verified",icorr,uA/cm2,9.7,0.221645,0.22164499999999998,consistent,22.85 times current density in mA/cm2,0.9999999999999999
+R00241,P007,Y,"A: text/table, verified",icorr,uA/cm2,0.87,0.0198795,0.0198795,consistent,22.85 times current density in mA/cm2,1.0
+R00249,P007,Y,"A: text/table, verified",H2_cumulative,mL/cm2,0.33,0.050138,0.050138,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00250,P007,N,"A: text/table, verified",H2_cumulative,mL/cm2,0.85,0.1291433333333333,0.12914333333333333,consistent,Cumulative hydrogen volume divided by reported duration,1.0000000000000002
+R00251,P007,bare,"A: text/table, verified",H2_cumulative,mL/cm2,3.56,0.5408826666666666,0.5408826666666666,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00252,P007,bare,"C: figure-read, medium confidence",H2_cumulative,mL.cm^-2,2.55,1.4528625,1.4528625,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00253,P007,bare,"C: figure-read, medium confidence",H2_cumulative,mL.cm^-2,3.05,0.86886875,0.86886875,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00254,P007,bare,"C: figure-read, medium confidence",H2_cumulative,mL.cm^-2,3.35,0.6362208333333333,0.6362208333333333,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00255,P007,bare,"C: figure-read, medium confidence",H2_cumulative,mL.cm^-2,3.55,0.5393633333333333,0.5393633333333333,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00256,P007,N,"C: figure-read, medium confidence",H2_cumulative,mL.cm^-2,0.3,0.170925,0.170925,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00257,P007,N,"C: figure-read, medium confidence",H2_cumulative,mL.cm^-2,0.55,0.15668125,0.15668125,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00258,P007,N,"C: figure-read, medium confidence",H2_cumulative,mL.cm^-2,0.75,0.1424375,0.1424375,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00259,P007,N,"C: figure-read, medium confidence",H2_cumulative,mL.cm^-2,0.95,0.1443366666666667,0.14433666666666667,consistent,Cumulative hydrogen volume divided by reported duration,0.9999999999999998
+R00331,P012,Y,"A: text/table, verified",icorr,mA/cm2,0.126,2.8791,2.8791,consistent,22.85 times current density in mA/cm2,1.0
+R00333,P012,N,"A: text/table, verified",icorr,mA/cm2,0.052,1.1882,1.1882,consistent,22.85 times current density in mA/cm2,1.0
+R00339,P012,Y,"C: figure-read, medium confidence",H2_cumulative,ml/cm2,35.0,9.57563025210084,9.57563025210084,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00340,P012,Y,"C: figure-read, medium confidence",H2_cumulative,ml/cm2,68.0,9.296460707858426,9.296460707858426,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00341,P012,Y,"C: figure-read, medium confidence",H2_cumulative,ml/cm2,100.0,9.116,9.116,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00342,P012,Y,"B: figure-read, high confidence",H2_cumulative,ml/cm2,125.0,9.766026739801164,9.766026739801164,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00346,P012,Y,"C: figure-read, medium confidence",H2_cumulative,ml/cm2,20.0,1.562564278368186,1.5625642783681863,consistent,Cumulative hydrogen volume divided by reported duration,1.0000000000000002
+R00348,P013,bare,"A: text/table, verified",icorr,A/cm2,4.67e-05,1.067095,1.0670950000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00350,P013,Y,"A: text/table, verified",icorr,A/cm2,2.38e-05,0.54383,0.54383,consistent,22.85 times current density in mA/cm2,1.0
+R00352,P013,N,"A: text/table, verified",icorr,A/cm2,9.43e-06,0.2154755,0.2154755,consistent,22.85 times current density in mA/cm2,1.0
+R00354,P013,Y,"A: text/table, verified",icorr,A/cm2,1.82e-06,0.041587,0.041587000000000006,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00358,P013,bare,"A: text/table, verified",H2_rate,mL cm-2 d-1,2.08,4.74032,4.74032,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R00359,P013,bare,"A: text/table, verified",H2_rate,mL cm-2 d-1,0.76,1.73204,1.73204,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R00375,P014,Y,"A: text/table, verified",H2_cumulative,mL/cm2,0.19,0.0206195238095238,0.02061952380952381,consistent,Cumulative hydrogen volume divided by reported duration,1.0000000000000004
+R00382,P015,Y,"A: text/table, verified",icorr,uA/cm2,0.17,0.0038845,0.0038845000000000004,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00387,P015,Y,"A: text/table, verified",H2_cumulative,mL/cm2,0.31,0.0470993333333333,0.04709933333333333,consistent,Cumulative hydrogen volume divided by reported duration,1.0000000000000007
+R00389,P016,bare,"A: text/table, verified",icorr,uA/cm2,20.51,0.4686535000000001,0.46865350000000006,consistent,22.85 times current density in mA/cm2,0.9999999999999999
+R00391,P016,Y,"A: text/table, verified",icorr,uA/cm2,1.79,0.0409015,0.04090150000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00393,P016,Y,"A: text/table, verified",icorr,uA/cm2,0.01,0.0002285,0.00022850000000000002,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00407,P017,bare,"A: text/table, verified",icorr,A cm-2,0.00083,18.9655,18.9655,consistent,22.85 times current density in mA/cm2,1.0
+R00409,P017,Y,"A: text/table, verified",icorr,A cm-2,4.46e-06,0.101911,0.101911,consistent,22.85 times current density in mA/cm2,1.0
+R00410,P017,Y,"A: text/table, verified",CR_from_PDP,mm year-1,0.3,0.3,0.3,consistent,Reported linear corrosion rate in mm/y,1.0
+R00411,P017,Y,"A: text/table, verified",H2_rate,mL cm-2 day-1,0.16,0.36464,0.36464,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R00413,P017,Y,"A: text/table, verified",other_CR_mm_per_year,mm year-1,0.3,0.3,0.3,consistent,Reported linear corrosion rate in mm/y,1.0
+R00414,P017,,"B: figure-read, high confidence",H2_rate,mL cm-2 d-1,1.35,3.07665,3.07665,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R00415,P017,,"B: figure-read, high confidence",H2_rate,mL cm-2 d-1,1.95,4.44405,4.44405,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R00416,P017,,"B: figure-read, high confidence",H2_rate,mL cm-2 d-1,1.55,3.53245,3.53245,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R00417,P017,,"B: figure-read, high confidence",H2_rate,mL cm-2 d-1,3.3,7.5207,7.5207,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R00418,P017,,"C: figure-read, medium confidence",H2_rate,mL cm-2 d-1,0.45,1.02555,1.02555,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R00419,P017,,"C: figure-read, medium confidence",H2_rate,mL cm-2 d-1,0.27,0.61533,0.61533,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R00420,P017,,"C: figure-read, medium confidence",H2_rate,mL cm-2 d-1,0.17,0.38743,0.38743,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R00421,P017,,"C: figure-read, medium confidence",H2_rate,mL cm-2 d-1,0.1,0.2279,0.2279,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R00453,P018,bare,"C: figure-read, medium confidence",H2_cumulative,mL cm^-2,9.0,2.7348,2.7348,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00454,P018,bare,"C: figure-read, medium confidence",H2_cumulative,mL cm^-2,16.0,2.430933333333333,2.4309333333333334,consistent,Cumulative hydrogen volume divided by reported duration,1.0000000000000002
+R00457,P018,N,"C: figure-read, medium confidence",H2_cumulative,mL cm^-2,1.5,0.4558,0.4558,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00458,P018,N,"C: figure-read, medium confidence",H2_cumulative,mL cm^-2,2.2,0.3342533333333333,0.33425333333333335,consistent,Cumulative hydrogen volume divided by reported duration,1.0000000000000002
+R00459,P018,N,"C: figure-read, medium confidence",H2_cumulative,mL cm^-2,4.5,0.4558,0.4558,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00460,P018,N,"C: figure-read, medium confidence",H2_cumulative,mL cm^-2,10.3,0.8094379310344828,0.8094379310344828,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00461,P018,Y,"C: figure-read, medium confidence",H2_cumulative,mL cm^-2,0.4,0.1215466666666667,0.12154666666666666,consistent,Cumulative hydrogen volume divided by reported duration,0.9999999999999997
+R00462,P018,Y,"C: figure-read, medium confidence",H2_cumulative,mL cm^-2,0.6,0.0911599999999999,0.09115999999999999,consistent,Cumulative hydrogen volume divided by reported duration,1.000000000000001
+R00463,P018,Y,"C: figure-read, medium confidence",H2_cumulative,mL cm^-2,1.2,0.1215466666666667,0.12154666666666666,consistent,Cumulative hydrogen volume divided by reported duration,0.9999999999999997
+R00464,P018,Y,"C: figure-read, medium confidence",H2_cumulative,mL cm^-2,3.8,0.2986275862068966,0.29862758620689656,consistent,Cumulative hydrogen volume divided by reported duration,0.9999999999999998
+R00484,P020,bare,"A: text/table, verified",icorr,μA/cm2,40.0,0.914,0.914,consistent,22.85 times current density in mA/cm2,1.0
+R00486,P020,Y,"A: text/table, verified",icorr,μA/cm2,2.0,0.0457,0.045700000000000005,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00488,P020,Y,"A: text/table, verified",icorr,μA/cm2,7.0,0.15995,0.15995,consistent,22.85 times current density in mA/cm2,1.0
+R00490,P020,Y,"A: text/table, verified",icorr,μA/cm2,16.0,0.3656,0.36560000000000004,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00519,P021,bare,"A: text/table, verified",icorr,mA/cm2,0.097,2.21645,2.21645,consistent,22.85 times current density in mA/cm2,1.0
+R00520,P021,Y,"A: text/table, verified",icorr,mA/cm2,0.091,2.07935,2.0793500000000003,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00521,P021,N,"A: text/table, verified",icorr,mA/cm2,0.045,1.02825,1.02825,consistent,22.85 times current density in mA/cm2,1.0
+R00522,P021,Y,"A: text/table, verified",icorr,mA/cm2,0.022,0.5027,0.5027,consistent,22.85 times current density in mA/cm2,1.0
+R00523,P021,Y,"A: text/table, verified",icorr,mA/cm2,0.0012,0.02742,0.02742,consistent,22.85 times current density in mA/cm2,1.0
+R00524,P021,bare,"A: text/table, verified",CR_from_PDP,mm/year,2.216,2.216,2.216,consistent,Reported linear corrosion rate in mm/y,1.0
+R00525,P021,Y,"A: text/table, verified",CR_from_PDP,mm/year,2.079,2.079,2.079,consistent,Reported linear corrosion rate in mm/y,1.0
+R00526,P021,N,"A: text/table, verified",CR_from_PDP,mm/year,1.028,1.028,1.028,consistent,Reported linear corrosion rate in mm/y,1.0
+R00527,P021,Y,"A: text/table, verified",CR_from_PDP,mm/year,0.502,0.502,0.502,consistent,Reported linear corrosion rate in mm/y,1.0
+R00528,P021,Y,"A: text/table, verified",CR_from_PDP,mm/year,0.027,0.027,0.027,consistent,Reported linear corrosion rate in mm/y,1.0
+R00542,P022,bare,"A: text/table, verified",CR_from_PDP,mm/year,24.69,24.69,24.69,consistent,Reported linear corrosion rate in mm/y,1.0
+R00543,P022,Y,"A: text/table, verified",CR_from_PDP,mm/year,13.21,13.21,13.21,consistent,Reported linear corrosion rate in mm/y,1.0
+R00591,P024,bare,"A: text/table, verified",icorr,A/cm2,4.5e-05,1.02825,1.02825,consistent,22.85 times current density in mA/cm2,1.0
+R00592,P024,bare,"A: text/table, verified",icorr,A/cm2,3.59e-05,0.820315,0.8203150000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00593,P024,bare,"A: text/table, verified",icorr,A/cm2,4.4e-05,1.0054,1.0054,consistent,22.85 times current density in mA/cm2,1.0
+R00594,P024,bare,"A: text/table, verified",icorr,A/cm2,8.49e-08,0.001939965,0.0019399650000000003,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00595,P024,bare,"A: text/table, verified",icorr,A/cm2,2.68e-07,0.0061238,0.0061238,consistent,22.85 times current density in mA/cm2,1.0
+R00596,P024,bare,"A: text/table, verified",icorr,A/cm2,3.11e-07,0.00710635,0.007106350000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00597,P024,bare,"A: text/table, verified",icorr,A/cm2,2.69e-07,0.00614665,0.00614665,consistent,22.85 times current density in mA/cm2,1.0
+R00598,P024,Y,"A: text/table, verified",icorr,A/cm2,1.92e-05,0.4387200000000001,0.43872,consistent,22.85 times current density in mA/cm2,0.9999999999999998
+R00599,P024,Y,"A: text/table, verified",icorr,A/cm2,2.36e-06,0.053926,0.053925999999999995,consistent,22.85 times current density in mA/cm2,0.9999999999999999
+R00600,P024,Y,"A: text/table, verified",icorr,A/cm2,2.03e-05,0.463855,0.463855,consistent,22.85 times current density in mA/cm2,1.0
+R00601,P024,Y,"A: text/table, verified",icorr,A/cm2,3.48e-07,0.0079518,0.0079518,consistent,22.85 times current density in mA/cm2,1.0
+R00602,P024,Y,"A: text/table, verified",icorr,A/cm2,2e-07,0.00457,0.00457,consistent,22.85 times current density in mA/cm2,1.0
+R00603,P024,Y,"A: text/table, verified",icorr,A/cm2,2.73e-07,0.00623805,0.006238050000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00604,P024,Y,"A: text/table, verified",icorr,A/cm2,3.15e-07,0.00719775,0.007197750000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00634,P025,bare,"A: text/table, verified",icorr,log(A/cm2),-4.19,1.475319913344187,1.4753199133441866,consistent,22.85 times current density in mA/cm2,0.9999999999999997
+R00635,P025,N,"A: text/table, verified",icorr,log(A/cm2),-5.12,0.1733349758941685,0.17333497589416846,consistent,22.85 times current density in mA/cm2,0.9999999999999999
+R00636,P025,Y,"A: text/table, verified",icorr,log(A/cm2),-4.99,0.2338224487361522,0.23382244873615224,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00637,P025,Y,"A: text/table, verified",icorr,log(A/cm2),-7.34,0.0010444465132699,0.0010444465132699898,consistent,22.85 times current density in mA/cm2,1.000000000000086
+R00638,P025,bare,"A: text/table, verified",CR_from_PDP,mm/y,1.47531,1.47531,1.47531,consistent,Reported linear corrosion rate in mm/y,1.0
+R00639,P025,N,"A: text/table, verified",CR_from_PDP,mm/y,0.17334,0.17334,0.17334,consistent,Reported linear corrosion rate in mm/y,1.0
+R00640,P025,Y,"A: text/table, verified",CR_from_PDP,mm/y,0.23382,0.23382,0.23382,consistent,Reported linear corrosion rate in mm/y,1.0
+R00641,P025,Y,"A: text/table, verified",CR_from_PDP,mm/y,0.00104,0.00104,0.00104,consistent,Reported linear corrosion rate in mm/y,1.0
+R00646,P025,bare,"A: text/table, verified",H2_cumulative,mL/cm2,25.0,3.907750342935528,3.9077503429355276,consistent,Cumulative hydrogen volume divided by reported duration,0.9999999999999999
+R00647,P025,Y,"A: text/table, verified",H2_cumulative,mL/cm2,8.0,1.250480109739369,1.250480109739369,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00659,P025,bare,"C: figure-read, medium confidence",H2_cumulative,mL/cm2,9.0,5.4696,5.4696,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00660,P025,bare,"C: figure-read, medium confidence",H2_cumulative,mL/cm2,20.0,5.471788715486194,5.471788715486194,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00661,P025,bare,"C: figure-read, medium confidence",H2_cumulative,mL/cm2,27.0,5.093791390728477,5.093791390728477,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00662,P025,bare,"C: figure-read, medium confidence",H2_cumulative,mL/cm2,28.0,5.10496,5.10496,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00663,P025,N,"C: figure-read, medium confidence",H2_cumulative,mL/cm2,4.0,2.430933333333333,2.4309333333333334,consistent,Cumulative hydrogen volume divided by reported duration,1.0000000000000002
+R00664,P025,N,"C: figure-read, medium confidence",H2_cumulative,mL/cm2,12.0,3.283073229291717,3.2830732292917166,consistent,Cumulative hydrogen volume divided by reported duration,0.9999999999999999
+R00665,P025,N,"C: figure-read, medium confidence",H2_cumulative,mL/cm2,18.0,3.395860927152318,3.395860927152318,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00666,P025,N,"C: figure-read, medium confidence",H2_cumulative,mL/cm2,19.0,3.46408,3.46408,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00667,P025,Y,"C: figure-read, medium confidence",H2_cumulative,mL/cm2,3.0,1.8232,1.8232,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00668,P025,Y,"C: figure-read, medium confidence",H2_cumulative,mL/cm2,11.0,3.009483793517407,3.009483793517407,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00669,P025,Y,"C: figure-read, medium confidence",H2_cumulative,mL/cm2,17.0,3.207201986754967,3.2072019867549666,consistent,Cumulative hydrogen volume divided by reported duration,0.9999999999999999
+R00670,P025,Y,"C: figure-read, medium confidence",H2_cumulative,mL/cm2,18.0,3.28176,3.28176,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00671,P025,Y,"C: figure-read, medium confidence",H2_cumulative,mL/cm2,0.5,0.3038666666666667,0.3038666666666667,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00672,P025,Y,"C: figure-read, medium confidence",H2_cumulative,mL/cm2,2.0,0.5471788715486194,0.5471788715486194,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00673,P025,Y,"C: figure-read, medium confidence",H2_cumulative,mL/cm2,5.0,0.9432947019867548,0.9432947019867549,consistent,Cumulative hydrogen volume divided by reported duration,1.0000000000000002
+R00674,P025,Y,"C: figure-read, medium confidence",H2_cumulative,mL/cm2,5.5,1.00276,1.0027599999999999,consistent,Cumulative hydrogen volume divided by reported duration,0.9999999999999998
+R00717,P027,bare,"A: text/table, verified",icorr,A cm-2,5.32e-06,0.121562,0.121562,consistent,22.85 times current density in mA/cm2,1.0
+R00718,P027,N,"A: text/table, verified",icorr,A cm-2,5.3e-06,0.121105,0.121105,consistent,22.85 times current density in mA/cm2,1.0
+R00719,P027,Y,"A: text/table, verified",icorr,A cm-2,4.14e-06,0.094599,0.09459900000000002,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00732,P027,bare,"A: text/table, verified",H2_rate,mL cm-2 h-1,0.02663,1.45655448,1.4565544799999999,consistent,Hourly hydrogen flux multiplied by 24 before conversion,0.9999999999999999
+R00733,P027,N,"A: text/table, verified",H2_rate,mL cm-2 h-1,0.0227,1.2415992,1.2415992,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R00734,P027,Y,"A: text/table, verified",H2_rate,mL cm-2 h-1,0.02127,1.16338392,1.16338392,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R00735,P027,Y,"A: text/table, verified",H2_rate,mL cm-2 h-1,0.01032,0.5644627199999999,0.5644627199999999,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R00737,P028,bare,"A: text/table, verified",icorr,A/cm2,3.726e-05,0.851391,0.8513910000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00739,P028,N,"A: text/table, verified",icorr,A/cm2,2.052e-06,0.0468882,0.046888200000000005,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00741,P028,N,"A: text/table, verified",icorr,A/cm2,6.891e-07,0.015745935,0.015745935000000003,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00743,P028,Y,"A: text/table, verified",icorr,A/cm2,9.469e-09,0.00021636665,0.00021636665,consistent,22.85 times current density in mA/cm2,1.0
+R00745,P028,Y,"A: text/table, verified",icorr,A/cm2,8.732e-08,0.001995262,0.0019952620000000003,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00747,P028,Y,"A: text/table, verified",icorr,A/cm2,3.295e-07,0.007529075,0.0075290750000000005,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00751,P028,N,"A: text/table, verified",icorr,uA/cm2,2.052,0.0468882,0.046888200000000005,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00753,P028,N,"A: text/table, verified",icorr,uA/cm2,0.6891,0.015745935,0.015745935000000003,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00782,P029,bare,"A: text/table, verified",icorr,log(A cm-2),-4.46,0.7922937032840349,0.7922937032840349,consistent,22.85 times current density in mA/cm2,1.0
+R00783,P029,Y,"A: text/table, verified",icorr,log(A cm-2),-6.38,0.0095254654122971,0.009525465412297167,consistent,22.85 times current density in mA/cm2,1.000000000000007
+R00784,P029,Y,"A: text/table, verified",icorr,log(A cm-2),-6.8,0.0036214809447736,0.0036214809447736463,consistent,22.85 times current density in mA/cm2,1.0000000000000129
+R00785,P029,Y,"A: text/table, verified",icorr,log(A cm-2),-6.8,0.0036214809447736,0.0036214809447736463,consistent,22.85 times current density in mA/cm2,1.0000000000000129
+R00786,P029,Y,"A: text/table, verified",icorr,log(A cm-2),-6.93,0.0026846409130368,0.002684640913036827,consistent,22.85 times current density in mA/cm2,1.00000000000001
+R00787,P029,Y,"A: text/table, verified",icorr,log(A cm-2),-6.65,0.0051154778016286,0.0051154778016286526,consistent,22.85 times current density in mA/cm2,1.0000000000000104
+R00788,P029,bare,"A: text/table, verified",CR_from_PDP,mm/year,0.07923,0.07923,0.07923,consistent,Reported linear corrosion rate in mm/y,1.0
+R00789,P029,Y,"A: text/table, verified",CR_from_PDP,mm/year,0.00951,0.00951,0.00951,consistent,Reported linear corrosion rate in mm/y,1.0
+R00790,P029,Y,"A: text/table, verified",CR_from_PDP,mm/year,0.00362,0.00362,0.00362,consistent,Reported linear corrosion rate in mm/y,1.0
+R00791,P029,Y,"A: text/table, verified",CR_from_PDP,mm/year,0.00362,0.00362,0.00362,consistent,Reported linear corrosion rate in mm/y,1.0
+R00792,P029,Y,"A: text/table, verified",CR_from_PDP,mm/year,0.00268,0.00268,0.00268,consistent,Reported linear corrosion rate in mm/y,1.0
+R00793,P029,Y,"A: text/table, verified",CR_from_PDP,mm/year,0.00512,0.00512,0.00512,consistent,Reported linear corrosion rate in mm/y,1.0
+R00816,P030,bare,"A: text/table, verified",icorr,A/cm2,0.000589,13.45865,13.45865,consistent,22.85 times current density in mA/cm2,1.0
+R00818,P030,N,"A: text/table, verified",icorr,A/cm2,4.23e-05,0.966555,0.966555,consistent,22.85 times current density in mA/cm2,1.0
+R00820,P030,N,"A: text/table, verified",icorr,A/cm2,3.48e-06,0.079518,0.079518,consistent,22.85 times current density in mA/cm2,1.0
+R00822,P030,Y,"A: text/table, verified",icorr,A/cm2,8.38e-08,0.00191483,0.00191483,consistent,22.85 times current density in mA/cm2,1.0
+R00824,P030,Y,"A: text/table, verified",icorr,A/cm2,4.95e-08,0.001131075,0.001131075,consistent,22.85 times current density in mA/cm2,1.0
+R00825,P030,bare,"C: figure-read, medium confidence",H2_cumulative,mL/cm^2,2.0,2.729341317365269,2.7293413173652694,consistent,Cumulative hydrogen volume divided by reported duration,1.0000000000000002
+R00826,P030,bare,"C: figure-read, medium confidence",H2_cumulative,mL/cm^2,5.0,3.421921921921922,3.4219219219219217,consistent,Cumulative hydrogen volume divided by reported duration,0.9999999999999999
+R00827,P030,bare,"C: figure-read, medium confidence",H2_cumulative,mL/cm^2,6.0,2.7348,2.7348,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00828,P030,bare,"C: figure-read, medium confidence",H2_cumulative,mL/cm^2,6.4,2.060112994350282,2.0601129943502823,consistent,Cumulative hydrogen volume divided by reported duration,1.0000000000000002
+R00829,P030,,"C: figure-read, medium confidence",H2_cumulative,mL/cm^2,1.6,2.183473053892216,2.183473053892216,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00830,P030,,"C: figure-read, medium confidence",H2_cumulative,mL/cm^2,3.0,2.053153153153153,2.053153153153153,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00831,P030,,"C: figure-read, medium confidence",H2_cumulative,mL/cm^2,3.9,1.77762,1.77762,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R00832,P030,,"C: figure-read, medium confidence",H2_cumulative,mL/cm^2,4.4,1.416327683615819,1.4163276836158192,consistent,Cumulative hydrogen volume divided by reported duration,1.0000000000000002
+R00843,P032,bare,"A: text/table, verified",icorr,A/cm2,0.000121,2.76485,2.76485,consistent,22.85 times current density in mA/cm2,1.0
+R00845,P032,N,"A: text/table, verified",icorr,A/cm2,3.11e-08,0.000710635,0.0007106350000000002,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00847,P032,Y,"A: text/table, verified",icorr,A/cm2,1.52e-07,0.0034732,0.0034732000000000005,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00849,P032,Y,"A: text/table, verified",icorr,A/cm2,6.11e-06,0.1396135,0.1396135,consistent,22.85 times current density in mA/cm2,1.0
+R00850,P032,N,"A: text/table, verified",icorr,A/cm2,3.11e-08,0.000710635,0.0007106350000000002,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00851,P032,Y,"A: text/table, verified",icorr,A/cm2,1.52e-07,0.0034732,0.0034732000000000005,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00852,P032,Y,"A: text/table, verified",icorr,A/cm2,6.11e-06,0.1396135,0.1396135,consistent,22.85 times current density in mA/cm2,1.0
+R00860,P032,,"C: figure-read, medium confidence",H2_cumulative,mL·cm⁻²·h⁻¹,0.1,5.4696,5.4696,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R00861,P032,,"C: figure-read, medium confidence",H2_cumulative,mL·cm⁻²·h⁻¹,0.075,4.1022,4.1022,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R00862,P032,,"C: figure-read, medium confidence",H2_cumulative,mL·cm⁻²·h⁻¹,0.068,3.719328,3.719328,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R00863,P032,,"C: figure-read, medium confidence",H2_cumulative,mL·cm⁻²·h⁻¹,0.063,3.445848,3.445848,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R00864,P032,N,"C: figure-read, medium confidence",H2_cumulative,mL·cm⁻²·h⁻¹,0.055,3.00828,3.0082799999999996,consistent,Hourly hydrogen flux multiplied by 24 before conversion,0.9999999999999999
+R00865,P032,N,"C: figure-read, medium confidence",H2_cumulative,mL·cm⁻²·h⁻¹,0.045,2.46132,2.4613199999999997,consistent,Hourly hydrogen flux multiplied by 24 before conversion,0.9999999999999998
+R00866,P032,N,"C: figure-read, medium confidence",H2_cumulative,mL·cm⁻²·h⁻¹,0.04,2.18784,2.18784,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R00888,P034,Y,"A: text/table, verified",icorr,A/cm2,9.89e-07,0.02259865,0.022598650000000005,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00895,P034,bare,"A: text/table, verified",H2_rate,mL cm-2 h-1,0.0455,2.488668,2.4886679999999997,consistent,Hourly hydrogen flux multiplied by 24 before conversion,0.9999999999999998
+R00896,P034,Y,"A: text/table, verified",H2_rate,mL cm-2 h-1,0.0096,0.5250815999999999,0.5250815999999999,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R00897,P034,Y,"A: text/table, verified",H2_rate,mL cm-2 h-1,0.0047,0.2570712,0.2570712,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R00900,P034,bare,"C: figure-read, medium confidence",H2_rate,mL·cm^-2·h^-1,0.034,0.077486,1.859664,arithmetic corrected,Hourly hydrogen flux multiplied by 24 before conversion,24.0
+R00901,P034,bare,"C: figure-read, medium confidence",H2_rate,mL·cm^-2·h^-1,0.028,0.063812,1.531488,arithmetic corrected,Hourly hydrogen flux multiplied by 24 before conversion,24.0
+R00902,P034,bare,"C: figure-read, medium confidence",H2_rate,mL·cm^-2·h^-1,0.039,0.088881,2.133144,arithmetic corrected,Hourly hydrogen flux multiplied by 24 before conversion,24.0
+R00903,P034,bare,"C: figure-read, medium confidence",H2_rate,mL·cm^-2·h^-1,0.03,0.06837,1.6408800000000001,arithmetic corrected,Hourly hydrogen flux multiplied by 24 before conversion,24.0
+R00904,P034,bare,"C: figure-read, medium confidence",H2_rate,mL·cm^-2·h^-1,0.017,0.038743,0.929832,arithmetic corrected,Hourly hydrogen flux multiplied by 24 before conversion,24.0
+R00905,P034,Y,"C: figure-read, medium confidence",H2_rate,mL·cm^-2·h^-1,0.03,0.06837,1.6408800000000001,arithmetic corrected,Hourly hydrogen flux multiplied by 24 before conversion,24.0
+R00906,P034,Y,"C: figure-read, medium confidence",H2_rate,mL·cm^-2·h^-1,0.016,0.036464,0.8751359999999999,arithmetic corrected,Hourly hydrogen flux multiplied by 24 before conversion,23.999999999999996
+R00907,P034,Y,"C: figure-read, medium confidence",H2_rate,mL·cm^-2·h^-1,0.026,0.0592539999999999,1.4220959999999998,arithmetic corrected,Hourly hydrogen flux multiplied by 24 before conversion,24.00000000000004
+R00908,P034,Y,"C: figure-read, medium confidence",H2_rate,mL·cm^-2·h^-1,0.022,0.050138,1.203312,arithmetic corrected,Hourly hydrogen flux multiplied by 24 before conversion,23.999999999999996
+R00909,P034,Y,"C: figure-read, medium confidence",H2_rate,mL·cm^-2·h^-1,0.013,0.029627,0.7110479999999999,arithmetic corrected,Hourly hydrogen flux multiplied by 24 before conversion,23.999999999999996
+R00910,P034,Y,"C: figure-read, medium confidence",H2_rate,mL·cm^-2·h^-1,0.027,0.061533,1.4767919999999999,arithmetic corrected,Hourly hydrogen flux multiplied by 24 before conversion,24.0
+R00911,P034,Y,"C: figure-read, medium confidence",H2_rate,mL·cm^-2·h^-1,0.007,0.015953,0.382872,arithmetic corrected,Hourly hydrogen flux multiplied by 24 before conversion,24.0
+R00912,P034,Y,"C: figure-read, medium confidence",H2_rate,mL·cm^-2·h^-1,0.02,0.04558,1.09392,arithmetic corrected,Hourly hydrogen flux multiplied by 24 before conversion,24.0
+R00913,P034,Y,"C: figure-read, medium confidence",H2_rate,mL·cm^-2·h^-1,0.017,0.038743,0.929832,arithmetic corrected,Hourly hydrogen flux multiplied by 24 before conversion,24.0
+R00914,P034,Y,"C: figure-read, medium confidence",H2_rate,mL·cm^-2·h^-1,0.009,0.020511,0.4922639999999999,arithmetic corrected,Hourly hydrogen flux multiplied by 24 before conversion,23.999999999999993
+R00973,P037,bare,"A: text/table, verified",icorr,A/cm2,3.52e-05,0.80432,0.8043200000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R00974,P037,N,"A: text/table, verified",icorr,A/cm2,9.44e-06,0.215704,0.21570399999999998,consistent,22.85 times current density in mA/cm2,0.9999999999999999
+R00975,P037,Y,"A: text/table, verified",icorr,A/cm2,8.58e-07,0.0196053,0.0196053,consistent,22.85 times current density in mA/cm2,1.0
+R00980,P037,Y,"A: text/table, verified",H2_rate,mL/cm2/day,0.026,0.0592539999999999,0.059253999999999994,consistent,Daily hydrogen flux converted with factor 2.279,1.0000000000000016
+R00981,P037,N,"A: text/table, verified",H2_rate,mL/cm2/day,0.259,0.590261,0.590261,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R00982,P037,bare,"A: text/table, verified",H2_rate,mL/cm2/day,0.492,1.121268,1.121268,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R00986,P037,bare,"C: figure-read, medium confidence",H2_rate,mL cm^-2 h^-1,0.1,0.2279,5.4696,arithmetic corrected,Hourly hydrogen flux multiplied by 24 before conversion,24.0
+R00987,P037,bare,"C: figure-read, medium confidence",H2_rate,mL cm^-2 h^-1,0.06,0.13674,3.2817600000000002,arithmetic corrected,Hourly hydrogen flux multiplied by 24 before conversion,24.0
+R00988,P037,bare,"C: figure-read, medium confidence",H2_rate,mL cm^-2 h^-1,0.045,0.102555,2.4613199999999997,arithmetic corrected,Hourly hydrogen flux multiplied by 24 before conversion,24.0
+R00989,P037,bare,"C: figure-read, medium confidence",H2_rate,mL cm^-2 h^-1,0.035,0.079765,1.91436,arithmetic corrected,Hourly hydrogen flux multiplied by 24 before conversion,24.0
+R01083,P040,,"C: figure-read, medium confidence",H2_cumulative,mL·cm⁻²·h⁻¹,0.028,1.531488,1.531488,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R01084,P040,,"C: figure-read, medium confidence",H2_cumulative,mL·cm⁻²·h⁻¹,0.025,1.3674,1.3674,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R01085,P040,,"C: figure-read, medium confidence",H2_cumulative,mL·cm⁻²·h⁻¹,0.022,1.203312,1.203312,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R01086,P040,,"C: figure-read, medium confidence",H2_cumulative,mL·cm⁻²·h⁻¹,0.021,1.148616,1.148616,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R01087,P040,N,"C: figure-read, medium confidence",H2_cumulative,mL·cm⁻²·h⁻¹,0.028,1.531488,1.531488,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R01088,P040,N,"C: figure-read, medium confidence",H2_cumulative,mL·cm⁻²·h⁻¹,0.024,1.312704,1.312704,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R01089,P040,N,"C: figure-read, medium confidence",H2_cumulative,mL·cm⁻²·h⁻¹,0.014,0.765744,0.765744,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R01090,P040,N,"C: figure-read, medium confidence",H2_cumulative,mL·cm⁻²·h⁻¹,0.011,0.601656,0.601656,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R01158,P042,bare,"A: text/table, verified",icorr,A/cm2,0.00998,228.043,228.04299999999998,consistent,22.85 times current density in mA/cm2,0.9999999999999999
+R01159,P042,bare,"A: text/table, verified",CR_from_PDP,mm/year,22.704,22.704,22.704,consistent,Reported linear corrosion rate in mm/y,1.0
+R01161,P042,bare,"A: text/table, verified",icorr,A/cm2,0.00638,145.783,145.78300000000002,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01162,P042,bare,"A: text/table, verified",CR_from_PDP,mm/year,14.583,14.583,14.583,consistent,Reported linear corrosion rate in mm/y,1.0
+R01164,P042,bare,"A: text/table, verified",icorr,A/cm2,0.00083,18.9655,18.9655,consistent,22.85 times current density in mA/cm2,1.0
+R01165,P042,bare,"A: text/table, verified",CR_from_PDP,mm/year,3.696,3.696,3.696,consistent,Reported linear corrosion rate in mm/y,1.0
+R01167,P042,Y,"A: text/table, verified",icorr,A/cm2,4.46e-06,0.101911,0.101911,consistent,22.85 times current density in mA/cm2,1.0
+R01168,P042,Y,"A: text/table, verified",CR_from_PDP,mm/year,0.229,0.229,0.229,consistent,Reported linear corrosion rate in mm/y,1.0
+R01170,P042,Y,"A: text/table, verified",icorr,A/cm2,9.74e-09,0.000222559,0.00022255900000000002,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01171,P042,Y,"A: text/table, verified",CR_from_PDP,mm/year,0.002,0.002,0.002,consistent,Reported linear corrosion rate in mm/y,1.0
+R01172,P042,Y,"A: text/table, verified",CR_from_PDP,mm/year,0.008,0.008,0.008,consistent,Reported linear corrosion rate in mm/y,1.0
+R01174,P042,Y,"A: text/table, verified",icorr,A/cm2,3.81e-08,0.000870585,0.000870585,consistent,22.85 times current density in mA/cm2,1.0
+R01175,P042,Y,"A: text/table, verified",CR_from_PDP,mm/year,0.008,0.008,0.008,consistent,Reported linear corrosion rate in mm/y,1.0
+R01176,P042,Y,"A: text/table, verified",H2_rate,mL/cm2/day,0.012,0.027348,0.027348,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01177,P042,Y,"A: text/table, verified",H2_rate,mL/cm2/day,0.014,0.031906,0.031906,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01178,P042,Y,"A: text/table, verified",H2_rate,mL/cm2/day,0.034,0.077486,0.077486,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01180,P042,Y,"A: text/table, verified",H2_rate,mL/cm2/day,1.192,2.716568,2.7165679999999996,consistent,Daily hydrogen flux converted with factor 2.279,0.9999999999999999
+R01190,P042,Y,"C: figure-read, medium confidence",H2_rate,ml/cm2/day,0.13,0.29627,0.29627,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01191,P042,Y,"C: figure-read, medium confidence",H2_rate,ml/cm2/day,0.65,1.48135,1.48135,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01192,P042,Y,"B: figure-read, high confidence",H2_rate,ml/cm2/day,1.2,2.7348,2.7348,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01193,P042,Y,"C: figure-read, medium confidence",H2_rate,ml/cm2/day,0.015,0.034185,0.034185,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01194,P042,Y,"C: figure-read, medium confidence",H2_rate,ml/cm2/day,0.022,0.050138,0.050137999999999995,consistent,Daily hydrogen flux converted with factor 2.279,0.9999999999999999
+R01195,P042,Y,"B: figure-read, high confidence",H2_rate,ml/cm2/day,0.04,0.09116,0.09116,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01196,P042,Y,"C: figure-read, medium confidence",H2_rate,ml/cm2/day,0.02,0.04558,0.04558,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01197,P042,Y,"C: figure-read, medium confidence",H2_rate,ml/cm2/day,0.055,0.125345,0.12534499999999998,consistent,Daily hydrogen flux converted with factor 2.279,0.9999999999999998
+R01198,P042,Y,"B: figure-read, high confidence",H2_rate,ml/cm2/day,0.095,0.216505,0.216505,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01211,P043,bare,"A: text/table, verified",CR_from_mass_loss,mm/year,8.426,8.426,8.426,consistent,Reported linear corrosion rate in mm/y,1.0
+R01212,P043,bare,"A: text/table, verified",CR_from_mass_loss,mm/year,2.481,2.481,2.481,consistent,Reported linear corrosion rate in mm/y,1.0
+R01213,P043,bare,"A: text/table, verified",CR_from_PDP,mmpy,8.701,8.701,8.701,consistent,Reported linear corrosion rate in mm/y,1.0
+R01214,P043,bare,"A: text/table, verified",CR_from_PDP,mmpy,5.218,5.218,5.218,consistent,Reported linear corrosion rate in mm/y,1.0
+R01215,P043,bare,"A: text/table, verified",CR_from_PDP,mmpy,4.003,4.003,4.003,consistent,Reported linear corrosion rate in mm/y,1.0
+R01216,P043,bare,"A: text/table, verified",CR_from_PDP,mmpy,6.483,6.483,6.483,consistent,Reported linear corrosion rate in mm/y,1.0
+R01217,P043,bare,"A: text/table, verified",CR_from_PDP,mmpy,4.24,4.24,4.24,consistent,Reported linear corrosion rate in mm/y,1.0
+R01218,P043,bare,"A: text/table, verified",CR_from_PDP,mmpy,2.836,2.836,2.836,consistent,Reported linear corrosion rate in mm/y,1.0
+R01219,P043,Y,"A: text/table, verified",CR_from_PDP,mmpy,0.269,0.269,0.269,consistent,Reported linear corrosion rate in mm/y,1.0
+R01220,P043,Y,"A: text/table, verified",CR_from_PDP,mmpy,0.276,0.276,0.276,consistent,Reported linear corrosion rate in mm/y,1.0
+R01221,P043,Y,"A: text/table, verified",CR_from_PDP,mmpy,0.221,0.221,0.221,consistent,Reported linear corrosion rate in mm/y,1.0
+R01222,P043,bare,"A: text/table, verified",CR_from_PDP,mmpy,5.97,5.97,5.97,consistent,Reported linear corrosion rate in mm/y,1.0
+R01223,P043,bare,"A: text/table, verified",CR_from_PDP,mmpy,4.52,4.52,4.52,consistent,Reported linear corrosion rate in mm/y,1.0
+R01224,P043,Y,"A: text/table, verified",CR_from_PDP,mmpy,0.26,0.26,0.26,consistent,Reported linear corrosion rate in mm/y,1.0
+R01240,P044,Y,"A: text/table, verified",H2_rate,mL/cm2/day,0.096,0.218784,0.218784,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01241,P044,Y,"A: text/table, verified",H2_rate,mL/cm2/day,0.083,0.189157,0.189157,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01242,P044,Y,"A: text/table, verified",H2_rate,mL/cm2/day,0.064,0.145856,0.14585599999999999,consistent,Daily hydrogen flux converted with factor 2.279,0.9999999999999998
+R01243,P044,Y,"A: text/table, verified",H2_rate,mL/cm2/day,0.062,0.141298,0.141298,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01244,P044,N,"A: text/table, verified",H2_rate,mL/cm2/day,1.506,3.432174,3.432174,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01246,P044,N,"A: text/table, verified",H2_rate,mL/cm2/day,1.982,4.516978,4.516978,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01247,P044,N,"A: text/table, verified",H2_rate,mL/cm2/day,3.106,7.078574,7.078574,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01248,P044,bare,"A: text/table, verified",H2_rate,mL/cm2/day,1.979,4.510141,4.510141,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01249,P044,bare,"A: text/table, verified",H2_rate,mL/cm2/day,1.655,3.771745,3.771745,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01250,P044,bare,"A: text/table, verified",H2_rate,mL/cm2/day,2.642,6.021118,6.0211179999999995,consistent,Daily hydrogen flux converted with factor 2.279,0.9999999999999999
+R01251,P044,bare,"A: text/table, verified",H2_rate,mL/cm2/day,3.518,8.017522,8.017522,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01252,P044,bare,"A: text/table, verified",H2_rate,mL/cm2/day,2.896,6.599983999999999,6.599983999999999,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01253,P044,bare,"A: text/table, verified",H2_rate,mL/cm2/day,2.413,5.499226999999999,5.499226999999999,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01254,P044,bare,"A: text/table, verified",H2_rate,mL/cm2/day,3.719,8.475601,8.475601,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01305,P044,Y,"A: text/table, verified",icorr,A/cm2,7.3e-08,0.00166805,0.0016680500000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01307,P044,Y,"A: text/table, verified",icorr,A/cm2,4.8e-06,0.10968,0.10968,consistent,22.85 times current density in mA/cm2,1.0
+R01309,P044,Y,"A: text/table, verified",icorr,A/cm2,5.1e-06,0.116535,0.11653500000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01311,P044,Y,"A: text/table, verified",icorr,A/cm2,2.6e-06,0.05941,0.05941,consistent,22.85 times current density in mA/cm2,1.0
+R01313,P044,Y,"A: text/table, verified",icorr,A/cm2,3e-06,0.06855,0.06855,consistent,22.85 times current density in mA/cm2,1.0
+R01347,P044,Y,"A: text/table, verified",CR_from_PDP,mm/year,0.069,0.069,0.069,consistent,Reported linear corrosion rate in mm/y,1.0
+R01381,P045,bare,"A: text/table, verified",icorr,A/cm2,0.0022,50.27000000000001,50.27000000000001,consistent,22.85 times current density in mA/cm2,1.0
+R01382,P045,bare,"A: text/table, verified",icorr,A/cm2,0.0012,27.42,27.42,consistent,22.85 times current density in mA/cm2,1.0
+R01383,P045,N,"A: text/table, verified",icorr,A/cm2,0.000403,9.20855,9.20855,consistent,22.85 times current density in mA/cm2,1.0
+R01384,P045,Y,"A: text/table, verified",icorr,A/cm2,7.31e-08,0.001670335,0.0016703350000000002,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01385,P045,bare,"A: text/table, verified",CR_from_PDP,mm/year,103.7,103.7,103.7,consistent,Reported linear corrosion rate in mm/y,1.0
+R01386,P045,bare,"A: text/table, verified",CR_from_PDP,mm/year,56.043,56.043,56.043,consistent,Reported linear corrosion rate in mm/y,1.0
+R01387,P045,N,"A: text/table, verified",CR_from_PDP,mm/year,18.409,18.409,18.409,consistent,Reported linear corrosion rate in mm/y,1.0
+R01388,P045,Y,"A: text/table, verified",CR_from_PDP,mm/year,0.003,0.003,0.003,consistent,Reported linear corrosion rate in mm/y,1.0
+R01393,P045,bare,"A: text/table, verified",other_CR_mm_per_year,mm/year,103.7,103.7,103.7,consistent,Reported linear corrosion rate in mm/y,1.0
+R01394,P045,,"A: text/table, verified",H2_rate,ml/cm2/day,3.3,7.5207,7.5207,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01395,P045,Y,"A: text/table, verified",H2_rate,ml/cm2/day,0.16,0.36464,0.36464,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01404,P046,bare,"A: text/table, verified",icorr,A/cm2,2.39e-06,0.0546115,0.05461150000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01405,P046,N,"A: text/table, verified",icorr,A/cm2,1.45e-07,0.00331325,0.0033132500000000002,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01406,P046,Y,"A: text/table, verified",icorr,A/cm2,1.26e-07,0.0028791,0.0028791000000000003,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01407,P046,Y,"A: text/table, verified",icorr,A/cm2,1.2e-07,0.002742,0.002742,consistent,22.85 times current density in mA/cm2,1.0
+R01408,P046,Y,"A: text/table, verified",icorr,A/cm2,5.81e-08,0.001327585,0.001327585,consistent,22.85 times current density in mA/cm2,1.0
+R01409,P046,Y,"A: text/table, verified",icorr,A/cm2,8.95e-08,0.002045075,0.0020450750000000004,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01410,P046,bare,"A: text/table, verified",icorr,A/cm2,2.39e-06,0.0546115,0.05461150000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01419,P047,bare,"A: text/table, verified",icorr,µA/cm2,28.79,0.6578515,0.6578515,consistent,22.85 times current density in mA/cm2,1.0
+R01422,P047,,"A: text/table, verified",icorr,µA/cm2,0.24,0.005484,0.005484,consistent,22.85 times current density in mA/cm2,1.0
+R01455,P049,bare,"A: text/table, verified",icorr,μA/cm2,232.6,5.31491,5.31491,consistent,22.85 times current density in mA/cm2,1.0
+R01456,P049,Y,"A: text/table, verified",icorr,μA/cm2,0.08,0.001828,0.0018280000000000002,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01457,P049,Y,"A: text/table, verified",icorr,μA/cm2,0.01,0.0002285,0.00022850000000000002,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01458,P049,N,"A: text/table, verified",icorr,μA/cm2,5.52,0.126132,0.126132,consistent,22.85 times current density in mA/cm2,1.0
+R01459,P049,bare,"A: text/table, verified",CR_from_PDP,mm/year,5.31,5.31,5.31,consistent,Reported linear corrosion rate in mm/y,1.0
+R01460,P049,Y,"A: text/table, verified",CR_from_PDP,mm/year,0.002,0.002,0.002,consistent,Reported linear corrosion rate in mm/y,1.0
+R01461,P049,Y,"A: text/table, verified",CR_from_PDP,mm/year,0.0002,0.0002,0.0002,consistent,Reported linear corrosion rate in mm/y,1.0
+R01462,P049,N,"A: text/table, verified",CR_from_PDP,mm/year,0.12,0.12,0.12,consistent,Reported linear corrosion rate in mm/y,1.0
+R01474,P049,,"A: text/table, verified",H2_rate,ml/cm2/day,0.9,2.0511,2.0511,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01475,P049,Y,"A: text/table, verified",H2_rate,ml/cm2/day,0.27,0.61533,0.61533,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01476,P049,Y,"A: text/table, verified",H2_rate,ml/cm2/day,0.12,0.27348,0.27348,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01489,P050,bare,"A: text/table, verified",icorr,µA/cm2,4.33,0.0989405,0.0989405,consistent,22.85 times current density in mA/cm2,1.0
+R01491,P050,Y,"A: text/table, verified",icorr,µA/cm2,0.95,0.0217075,0.0217075,consistent,22.85 times current density in mA/cm2,1.0
+R01496,P050,bare,"A: text/table, verified",CR_from_H2,mm/year,0.559,0.559,0.559,consistent,Reported linear corrosion rate in mm/y,1.0
+R01497,P050,Y,"A: text/table, verified",CR_from_H2,mm/year,0.506,0.506,0.506,consistent,Reported linear corrosion rate in mm/y,1.0
+R01498,P050,Y,"A: text/table, verified",CR_from_H2,mm/year,0.149,0.149,0.149,consistent,Reported linear corrosion rate in mm/y,1.0
+R01510,P051,Y,"A: text/table, verified",icorr,A/cm2,1.1e-09,2.5135e-05,2.5135e-05,consistent,22.85 times current density in mA/cm2,1.0
+R01511,P051,Y,"A: text/table, verified",icorr,A/cm2,7.3e-08,0.00166805,0.0016680500000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01513,P051,Y,"A: text/table, verified",CR_from_PDP,mm/year,0.00025,0.00025,0.00025,consistent,Reported linear corrosion rate in mm/y,1.0
+R01514,P051,Y,"A: text/table, verified",CR_from_PDP,mm/year,0.0016,0.0016,0.0016,consistent,Reported linear corrosion rate in mm/y,1.0
+R01515,P051,bare,"A: text/table, verified",CR_from_PDP,mm/year,21.0,21.0,21.0,consistent,Reported linear corrosion rate in mm/y,1.0
+R01525,P051,Y,"A: text/table, verified",H2_rate,mL/cm2/day,0.31,0.70649,0.70649,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01526,P051,Y,"A: text/table, verified",H2_rate,mL/cm2/day,0.36,0.82044,0.82044,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01527,P051,Y,"A: text/table, verified",H2_rate,mL/cm2/day,0.21,0.47859,0.47858999999999996,consistent,Daily hydrogen flux converted with factor 2.279,0.9999999999999999
+R01529,P051,Y,"A: text/table, verified",H2_rate,mL/cm2/day,1.66,3.78314,3.7831399999999995,consistent,Daily hydrogen flux converted with factor 2.279,0.9999999999999999
+R01530,P051,Y,"A: text/table, verified",H2_rate,mL/cm2/day,0.068,0.154972,0.154972,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R01550,P052,bare,"A: text/table, verified",H2_cumulative,ml/cm2,13.4,1.696588888888889,1.696588888888889,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R01551,P052,Y,"A: text/table, verified",H2_cumulative,ml/cm2,4.8,0.6077333333333333,0.6077333333333333,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R01589,P055,bare,"A: text/table, verified",icorr,A/cm2,3.48e-05,0.79518,0.79518,consistent,22.85 times current density in mA/cm2,1.0
+R01590,P055,N,"A: text/table, verified",icorr,A/cm2,1.76e-05,0.40216,0.4021600000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01591,P055,Y,"A: text/table, verified",icorr,A/cm2,5.98e-06,0.136643,0.13664300000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01592,P055,Y,"A: text/table, verified",icorr,A/cm2,8.91e-10,2.035935e-05,2.035935e-05,consistent,22.85 times current density in mA/cm2,1.0
+R01593,P055,bare,"A: text/table, verified",icorr,μA/cm2,34.8,0.79518,0.79518,consistent,22.85 times current density in mA/cm2,1.0
+R01594,P055,N,"A: text/table, verified",icorr,μA/cm2,17.64,0.403074,0.403074,consistent,22.85 times current density in mA/cm2,1.0
+R01595,P055,Y,"A: text/table, verified",icorr,μA/cm2,5.98,0.136643,0.13664300000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01596,P055,Y,"A: text/table, verified",icorr,μA/cm2,0.0008913,2.0366205e-05,2.0366205000000002e-05,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01619,P055,bare,"A: text/table, verified",H2_cumulative,ml/cm2,35.0,11.395,11.395,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R01620,P055,N,"A: text/table, verified",H2_cumulative,ml/cm2,13.0,4.232428571428572,4.232428571428572,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R01621,P055,Y,"A: text/table, verified",H2_cumulative,ml/cm2,12.5,4.069642857142857,4.069642857142857,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R01634,P057,bare,"A: text/table, verified",icorr,uA/cm2,27.4,0.62609,0.6260899999999999,consistent,22.85 times current density in mA/cm2,0.9999999999999998
+R01639,P057,N,"A: text/table, verified",icorr,uA/cm2,6.23,0.1423555,0.14235550000000002,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01644,P057,Y,"A: text/table, verified",icorr,uA/cm2,2.5,0.057125,0.057125,consistent,22.85 times current density in mA/cm2,1.0
+R01651,P057,Y,"A: text/table, verified",icorr,uA/cm2,1.92,0.043872,0.043872,consistent,22.85 times current density in mA/cm2,1.0
+R01658,P057,Y,"A: text/table, verified",icorr,uA/cm2,1.67,0.0381595,0.0381595,consistent,22.85 times current density in mA/cm2,1.0
+R01665,P057,Y,"A: text/table, verified",icorr,uA/cm2,0.33,0.0075405,0.0075405,consistent,22.85 times current density in mA/cm2,1.0
+R01671,P057,Y,"A: text/table, verified",H2_cumulative,mL/cm2,0.99,0.1079526315789474,0.10795263157894737,consistent,Cumulative hydrogen volume divided by reported duration,0.9999999999999998
+R01672,P057,Y,"A: text/table, verified",H2_cumulative,mL/cm2,5.85,0.6348642857142857,0.6348642857142857,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R01673,P057,Y,"A: text/table, verified",H2_cumulative,mL/cm2,4.54,0.4926980952380952,0.4926980952380952,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R01674,P057,Y,"A: text/table, verified",H2_cumulative,mL/cm2,6.87,0.7455585714285714,0.7455585714285714,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R01689,P059,bare,"A: text/table, verified",H2_rate,mL·cm-2·h-1,2.12,115.95552,115.95552,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R01690,P059,N,"A: text/table, verified",H2_rate,mL·cm-2·h-1,1.58,86.41968,86.41968,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R01691,P059,Y,"A: text/table, verified",H2_rate,mL·cm-2·h-1,0.56,30.62976,30.62976,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R01692,P059,N,"A: text/table, verified",H2_rate,mL·cm-2·h-1,0.004,0.218784,0.21878399999999998,consistent,Hourly hydrogen flux multiplied by 24 before conversion,0.9999999999999999
+R01695,P059,bare,"A: text/table, verified",icorr,A cm-2,2.48e-05,0.5666800000000001,0.56668,consistent,22.85 times current density in mA/cm2,0.9999999999999998
+R01697,P059,N,"A: text/table, verified",icorr,A cm-2,1.6e-06,0.03656,0.03656,consistent,22.85 times current density in mA/cm2,1.0
+R01699,P059,N,"A: text/table, verified",icorr,A cm-2,2.96e-07,0.0067636,0.0067636,consistent,22.85 times current density in mA/cm2,1.0
+R01701,P059,bare,"A: text/table, verified",icorr,A cm-2,7.21e-06,0.1647485,0.1647485,consistent,22.85 times current density in mA/cm2,1.0
+R01703,P059,N,"A: text/table, verified",icorr,A cm-2,1.03e-05,0.235355,0.235355,consistent,22.85 times current density in mA/cm2,1.0
+R01705,P059,N,"A: text/table, verified",icorr,A cm-2,4.19e-06,0.0957415,0.0957415,consistent,22.85 times current density in mA/cm2,1.0
+R01745,P061,bare,"A: text/table, verified",icorr,A/cm2,6.951e-05,1.5883035,1.5883035,consistent,22.85 times current density in mA/cm2,1.0
+R01787,P064,bare,"A: text/table, verified",CR_from_mass_loss,mg/cm2/day,2.6,5.460000000000001,5.460000000000001,consistent,Daily area-normalized mass loss converted with factor 2.10,1.0
+R01788,P064,bare,"A: text/table, verified",CR_from_mass_loss,mg/cm2/day,3.7,7.77,7.7700000000000005,consistent,Daily area-normalized mass loss converted with factor 2.10,1.0000000000000002
+R01789,P064,bare,"A: text/table, verified",CR_from_mass_loss,mg/cm2/day,3.12,6.552,6.5520000000000005,consistent,Daily area-normalized mass loss converted with factor 2.10,1.0000000000000002
+R01790,P064,Y,"A: text/table, verified",CR_from_mass_loss,mg/cm2/day,0.19,0.399,0.399,consistent,Daily area-normalized mass loss converted with factor 2.10,1.0
+R01791,P064,Y,"A: text/table, verified",CR_from_mass_loss,mg/cm2/day,0.11,0.231,0.231,consistent,Daily area-normalized mass loss converted with factor 2.10,1.0
+R01792,P064,Y,"A: text/table, verified",CR_from_mass_loss,mg/cm2/day,0.53,1.113,1.1130000000000002,consistent,Daily area-normalized mass loss converted with factor 2.10,1.0000000000000002
+R01793,P064,Y,"A: text/table, verified",CR_from_mass_loss,mg/cm2/day,0.42,0.882,0.882,consistent,Daily area-normalized mass loss converted with factor 2.10,1.0
+R01794,P064,bare,"A: text/table, verified",CR_from_mass_loss,mg/cm2/day,2.83,5.943000000000001,5.9430000000000005,consistent,Daily area-normalized mass loss converted with factor 2.10,0.9999999999999999
+R01939,P071,Y,"A: text/table, verified",other_CR_mm_per_year,mpy,1116.0,28.3464,28.3464,consistent,Mils per year multiplied by 0.0254,1.0
+R01940,P071,Y,"A: text/table, verified",other_CR_mm_per_year,mpy,554.0,14.0716,14.0716,consistent,Mils per year multiplied by 0.0254,1.0
+R01941,P071,Y,"A: text/table, verified",other_CR_mm_per_year,mpy,1273.0,32.3342,32.334199999999996,consistent,Mils per year multiplied by 0.0254,0.9999999999999998
+R01942,P071,Y,"A: text/table, verified",other_CR_mm_per_year,mpy,455.0,11.557,11.557,consistent,Mils per year multiplied by 0.0254,1.0
+R01943,P071,Y,"A: text/table, verified",other_CR_mm_per_year,mpy,1116.0,28.3464,28.3464,consistent,Mils per year multiplied by 0.0254,1.0
+R01944,P071,Y,"A: text/table, verified",other_CR_mm_per_year,mpy,555.0,14.097,14.097,consistent,Mils per year multiplied by 0.0254,1.0
+R01945,P071,Y,"A: text/table, verified",other_CR_mm_per_year,mpy,20.0,0.508,0.508,consistent,Mils per year multiplied by 0.0254,1.0
+R01962,P073,bare,"A: text/table, verified",icorr,A/cm2,7.18e-07,0.0164063,0.016406300000000002,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01963,P073,Y,"A: text/table, verified",icorr,A/cm2,7.73e-10,1.766305e-05,1.7663050000000004e-05,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01964,P073,Y,"A: text/table, verified",icorr,A/cm2,1.1e-10,2.5135e-06,2.5135e-06,consistent,22.85 times current density in mA/cm2,1.0
+R01975,P073,bare,"A: text/table, verified",icorr,A/cm2,8.5e-07,0.0194225,0.019422500000000002,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R01976,P073,Y,"A: text/table, verified",icorr,A/cm2,9.66e-10,2.20731e-05,2.20731e-05,consistent,22.85 times current density in mA/cm2,1.0
+R01977,P073,Y,"A: text/table, verified",icorr,A/cm2,1.64e-11,3.7474e-07,3.7474e-07,consistent,22.85 times current density in mA/cm2,1.0
+R02013,P075,bare,"A: text/table, verified",icorr,uA/cm2,212.031,4.844908350000001,4.84490835,consistent,22.85 times current density in mA/cm2,0.9999999999999998
+R02014,P075,Y,"A: text/table, verified",icorr,uA/cm2,1.795,0.04101575,0.041015750000000004,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02015,P075,Y,"A: text/table, verified",icorr,uA/cm2,0.89,0.0203365,0.020336500000000004,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02016,P075,Y,"A: text/table, verified",icorr,uA/cm2,13.092,0.2991522,0.29915220000000003,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02086,P079,bare,"A: text/table, verified",icorr,A·cm−2,0.0003187,7.282295,7.282295,consistent,22.85 times current density in mA/cm2,1.0
+R02087,P079,N (interlayer/other only),"A: text/table, verified",icorr,A·cm−2,2.284e-05,0.5218940000000001,0.5218940000000001,consistent,22.85 times current density in mA/cm2,1.0
+R02088,P079,Y,"A: text/table, verified",icorr,A·cm−2,2.599e-07,0.005938715,0.005938715,consistent,22.85 times current density in mA/cm2,1.0
+R02090,P079,bare,"A: text/table, verified",icorr,A·cm−2,0.0001451,3.315535,3.3155350000000006,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02092,P079,Y,"A: text/table, verified",icorr,A·cm−2,2.488e-07,0.00568508,0.005685080000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02093,P079,N (interlayer/other only),"A: text/table, verified",icorr,A·cm−2,1.228e-05,0.280598,0.280598,consistent,22.85 times current density in mA/cm2,1.0
+R02128,P081,bare,"A: text/table, verified",icorr,µA/cm2,497.96,11.378386,11.378385999999999,consistent,22.85 times current density in mA/cm2,0.9999999999999999
+R02129,P081,Y,"A: text/table, verified",icorr,µA/cm2,4.88,0.111508,0.111508,consistent,22.85 times current density in mA/cm2,1.0
+R02136,P082,bare,"A: text/table, verified",icorr,µA/cm2,34.2,0.7814700000000001,0.7814700000000001,consistent,22.85 times current density in mA/cm2,1.0
+R02137,P082,Y,"A: text/table, verified",icorr,µA/cm2,16.6,0.3793100000000001,0.37931000000000004,consistent,22.85 times current density in mA/cm2,0.9999999999999999
+R02138,P082,Y,"A: text/table, verified",icorr,µA/cm2,6.5,0.148525,0.148525,consistent,22.85 times current density in mA/cm2,1.0
+R02139,P082,bare,"A: text/table, verified",CR_from_PDP,mm/year,29.9,29.9,29.9,consistent,Reported linear corrosion rate in mm/y,1.0
+R02140,P082,Y,"A: text/table, verified",CR_from_PDP,mm/year,14.5,14.5,14.5,consistent,Reported linear corrosion rate in mm/y,1.0
+R02141,P082,Y,"A: text/table, verified",CR_from_PDP,mm/year,5.6,5.6,5.6,consistent,Reported linear corrosion rate in mm/y,1.0
+R02142,P082,bare,"A: text/table, verified",CR_from_H2,mm/year,1.815,1.815,1.815,consistent,Reported linear corrosion rate in mm/y,1.0
+R02143,P082,bare,"A: text/table, verified",CR_from_H2,mm/year,3.465,3.465,3.465,consistent,Reported linear corrosion rate in mm/y,1.0
+R02144,P082,bare,"A: text/table, verified",CR_from_H2,mm/year,4.62,4.62,4.62,consistent,Reported linear corrosion rate in mm/y,1.0
+R02145,P082,Y,"A: text/table, verified",CR_from_H2,mm/year,1.43,1.43,1.43,consistent,Reported linear corrosion rate in mm/y,1.0
+R02146,P082,Y,"A: text/table, verified",CR_from_H2,mm/year,2.42,2.42,2.42,consistent,Reported linear corrosion rate in mm/y,1.0
+R02147,P082,Y,"A: text/table, verified",CR_from_H2,mm/year,3.35,3.35,3.35,consistent,Reported linear corrosion rate in mm/y,1.0
+R02148,P082,Y,"A: text/table, verified",CR_from_H2,mm/year,1.21,1.21,1.21,consistent,Reported linear corrosion rate in mm/y,1.0
+R02149,P082,Y,"A: text/table, verified",CR_from_H2,mm/year,2.31,2.31,2.31,consistent,Reported linear corrosion rate in mm/y,1.0
+R02150,P082,Y,"A: text/table, verified",CR_from_H2,mm/year,2.75,2.75,2.75,consistent,Reported linear corrosion rate in mm/y,1.0
+R02159,P083,bare,"A: text/table, verified",anodic_current_density_at_fixed_potential,mA/cm2,12.25,,,unit requires review,,
+R02160,P083,N (interlayer/other only),"A: text/table, verified",anodic_current_density_at_fixed_potential,mA/cm2,2.5,,,unit requires review,,
+R02161,P083,Y,"A: text/table, verified",anodic_current_density_at_fixed_potential,mA/cm2,1.0,,,unit requires review,,
+R02162,P083,Y,"A: text/table, verified",anodic_current_density_at_fixed_potential,mA/cm2,0.05,,,unit requires review,,
+R02167,P083,bare,"A: text/table, verified",CR_from_H2,mm/year,3.2,3.2,3.2,consistent,Reported linear corrosion rate in mm/y,1.0
+R02168,P083,N (interlayer/other only),"A: text/table, verified",CR_from_H2,mm/year,4.7,4.7,4.7,consistent,Reported linear corrosion rate in mm/y,1.0
+R02169,P083,Y,"A: text/table, verified",CR_from_H2,mm/year,3.3,3.3,3.3,consistent,Reported linear corrosion rate in mm/y,1.0
+R02170,P083,bare,"A: text/table, verified",CR_from_H2,mm/year,3.2,3.2,3.2,consistent,Reported linear corrosion rate in mm/y,1.0
+R02171,P083,Y,"A: text/table, verified",CR_from_H2,mm/year,1.2,1.2,1.2,consistent,Reported linear corrosion rate in mm/y,1.0
+R02175,P084,bare,"A: text/table, verified",CR_from_mass_loss,mm/y,5.12,5.12,5.12,consistent,Reported linear corrosion rate in mm/y,1.0
+R02176,P084,Y,"A: text/table, verified",CR_from_mass_loss,mm/y,4.11,4.11,4.11,consistent,Reported linear corrosion rate in mm/y,1.0
+R02177,P084,Y,"A: text/table, verified",CR_from_mass_loss,mm/y,3.03,3.03,3.03,consistent,Reported linear corrosion rate in mm/y,1.0
+R02184,P085,bare,"A: text/table, verified",icorr,A.cm-2,0.00025,5.7125,5.7125,consistent,22.85 times current density in mA/cm2,1.0
+R02186,P085,bare,"A: text/table, verified",CR_from_PDP,mpy,262.0,6.6548,6.6548,consistent,Mils per year multiplied by 0.0254,1.0
+R02187,P085,N (interlayer/other only),"A: text/table, verified",icorr,A.cm-2,8e-05,1.828,1.828,consistent,22.85 times current density in mA/cm2,1.0
+R02189,P085,N (interlayer/other only),"A: text/table, verified",CR_from_PDP,mpy,84.0,2.1336,2.1336,consistent,Mils per year multiplied by 0.0254,1.0
+R02190,P085,Y,"A: text/table, verified",icorr,A.cm-2,1.6e-05,0.3656,0.36560000000000004,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02192,P085,Y,"A: text/table, verified",CR_from_PDP,mpy,17.0,0.4318,0.43179999999999996,consistent,Mils per year multiplied by 0.0254,0.9999999999999999
+R02193,P085,Y,"A: text/table, verified",icorr,A.cm-2,2.5e-06,0.057125,0.057125,consistent,22.85 times current density in mA/cm2,1.0
+R02195,P085,Y,"A: text/table, verified",CR_from_PDP,mpy,2.6,0.06604,0.06604,consistent,Mils per year multiplied by 0.0254,1.0
+R02208,P085,N (interlayer/other only),"A: text/table, verified",H2_cumulative,mL/cm2,12.5,9.495833333333332,9.495833333333332,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+R02209,P085,Y,"A: text/table, verified",H2_cumulative,mL/cm2,2.9,2.203033333333333,2.2030333333333334,consistent,Cumulative hydrogen volume divided by reported duration,1.0000000000000002
+R02228,P086,bare,"A: text/table, verified",icorr,A/cm2,1.33e-05,0.303905,0.303905,consistent,22.85 times current density in mA/cm2,1.0
+R02229,P086,bare,"A: text/table, verified",CR_from_PDP,mm/yr,7.442,7.442,7.442,consistent,Reported linear corrosion rate in mm/y,1.0
+R02231,P086,N (interlayer/other only),"A: text/table, verified",icorr,A/cm2,7.1e-06,0.162235,0.162235,consistent,22.85 times current density in mA/cm2,1.0
+R02232,P086,N (interlayer/other only),"A: text/table, verified",CR_from_PDP,mm/yr,3.973,3.973,3.973,consistent,Reported linear corrosion rate in mm/y,1.0
+R02234,P086,N (interlayer/other only),"A: text/table, verified",icorr,A/cm2,4.17e-06,0.0952845,0.09528450000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02235,P086,N (interlayer/other only),"A: text/table, verified",CR_from_PDP,mm/yr,2.333,2.333,2.333,consistent,Reported linear corrosion rate in mm/y,1.0
+R02237,P086,N (interlayer/other only),"A: text/table, verified",icorr,A/cm2,3.86e-06,0.088201,0.08820100000000002,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02238,P086,N (interlayer/other only),"A: text/table, verified",CR_from_PDP,mm/yr,2.16,2.16,2.16,consistent,Reported linear corrosion rate in mm/y,1.0
+R02240,P086,N (interlayer/other only),"A: text/table, verified",icorr,A/cm2,1.04e-05,0.23764,0.23764,consistent,22.85 times current density in mA/cm2,1.0
+R02241,P086,N (interlayer/other only),"A: text/table, verified",CR_from_PDP,mm/yr,5.82,5.82,5.82,consistent,Reported linear corrosion rate in mm/y,1.0
+R02243,P086,Y,"A: text/table, verified",icorr,A/cm2,7.42e-06,0.169547,0.16954700000000003,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02244,P086,Y,"A: text/table, verified",CR_from_PDP,mm/yr,4.152,4.152,4.152,consistent,Reported linear corrosion rate in mm/y,1.0
+R02245,P086,bare,"A: text/table, verified",icorr,uA/cm2,13.3,0.303905,0.30390500000000004,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02246,P086,N (interlayer/other only),"A: text/table, verified",icorr,uA/cm2,10.5,0.239925,0.23992500000000003,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02261,P087,bare,"A: text/table, verified",CR_from_PDP,mm/year,6.02,6.02,6.02,consistent,Reported linear corrosion rate in mm/y,1.0
+R02262,P087,bare,"A: text/table, verified",CR_from_PDP,mm/year,2.26,2.26,2.26,consistent,Reported linear corrosion rate in mm/y,1.0
+R02263,P087,bare,"A: text/table, verified",CR_from_PDP,mm/year,1.5,1.5,1.5,consistent,Reported linear corrosion rate in mm/y,1.0
+R02279,P088,bare,"A: text/table, verified",icorr,A·cm-2,0.0001419,3.242415,3.2424150000000003,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02280,P088,N (interlayer/other only),"A: text/table, verified",icorr,A·cm-2,1.177e-06,0.02689445,0.02689445,consistent,22.85 times current density in mA/cm2,1.0
+R02281,P088,Y,"A: text/table, verified",icorr,A·cm-2,3.37e-07,0.00770045,0.00770045,consistent,22.85 times current density in mA/cm2,1.0
+R02282,P088,Y,"A: text/table, verified",icorr,A·cm-2,3.071e-06,0.07017235,0.07017235000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02283,P088,Y,"A: text/table, verified",icorr,A·cm-2,6.65e-09,0.0001519525,0.00015195250000000002,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02323,P090,bare,"A: text/table, verified",CR_from_H2,mm/year,5.08,5.08,5.08,consistent,Reported linear corrosion rate in mm/y,1.0
+R02324,P090,bare,"A: text/table, verified",other_CR,mm/year,4.5,4.5,4.5,consistent,Reported linear corrosion rate in mm/y,1.0
+R02325,P090,Y,"A: text/table, verified",CR_from_H2,mm/year,1.16,1.16,1.16,consistent,Reported linear corrosion rate in mm/y,1.0
+R02326,P090,Y,"A: text/table, verified",other_CR,mm/year,1.02,1.02,1.02,consistent,Reported linear corrosion rate in mm/y,1.0
+R02327,P090,Y,"A: text/table, verified",CR_from_H2,mm/year,1.09,1.09,1.09,consistent,Reported linear corrosion rate in mm/y,1.0
+R02328,P090,Y,"A: text/table, verified",other_CR,mm/year,1.05,1.05,1.05,consistent,Reported linear corrosion rate in mm/y,1.0
+R02329,P090,bare,"A: text/table, verified",H2_rate,mL/cm2/day,2.04,4.64916,4.64916,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R02330,P090,Y,"A: text/table, verified",H2_rate,mL/cm2/day,0.58,1.32182,1.3218199999999998,consistent,Daily hydrogen flux converted with factor 2.279,0.9999999999999998
+R02331,P090,Y,"A: text/table, verified",H2_rate,mL/cm2/day,0.55,1.25345,1.25345,consistent,Daily hydrogen flux converted with factor 2.279,1.0
+R02362,P092,Y,"A: text/table, verified",H2_cumulative,µL/cm2,310.0,0.1009271428571429,0.10092714285714285,consistent,Cumulative hydrogen volume divided by reported duration,0.9999999999999996
+R02363,P092,N (interlayer/other only),"A: text/table, verified",CR_from_mass_loss,mg·cm-2·day-1,0.041,0.0861,0.08610000000000001,consistent,Daily area-normalized mass loss converted with factor 2.10,1.0000000000000002
+R02364,P092,Y,"A: text/table, verified",CR_from_mass_loss,mg·cm-2·day-1,0.029,0.0609,0.0609,consistent,Daily area-normalized mass loss converted with factor 2.10,1.0
+R02365,P092,Y,"A: text/table, verified",icorr,A·cm-2,2.4e-06,0.05484,0.05484,consistent,22.85 times current density in mA/cm2,1.0
+R02366,P092,Y,"A: text/table, verified",icorr,A·cm-2,1.43e-08,0.000326755,0.000326755,consistent,22.85 times current density in mA/cm2,1.0
+R02367,P092,N (interlayer/other only),"A: text/table, verified",icorr,A·cm-2,5.56e-07,0.0127046,0.0127046,consistent,22.85 times current density in mA/cm2,1.0
+R02368,P092,N (interlayer/other only),"A: text/table, verified",icorr,A·cm-2,5.32e-07,0.0121562,0.0121562,consistent,22.85 times current density in mA/cm2,1.0
+R02369,P092,N (interlayer/other only),"A: text/table, verified",icorr,A·cm-2,1.46e-07,0.0033361,0.0033361000000000003,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02370,P092,N (interlayer/other only),"A: text/table, verified",icorr,A·cm-2,1.3e-07,0.0029705,0.0029705,consistent,22.85 times current density in mA/cm2,1.0
+R02371,P092,Y,"A: text/table, verified",icorr,A·cm-2,3.58e-07,0.0081803,0.008180300000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02372,P092,Y,"A: text/table, verified",icorr,A·cm-2,1.02e-07,0.0023307,0.0023307000000000002,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02373,P092,Y,"A: text/table, verified",icorr,A·cm-2,1.66e-07,0.0037931,0.0037931,consistent,22.85 times current density in mA/cm2,1.0
+R02374,P092,Y,"A: text/table, verified",icorr,A·cm-2,4.97e-08,0.001135645,0.001135645,consistent,22.85 times current density in mA/cm2,1.0
+R02375,P092,Y,"A: text/table, verified",icorr,A·cm-2,1e-07,0.002285,0.002285,consistent,22.85 times current density in mA/cm2,1.0
+R02376,P092,Y,"A: text/table, verified",icorr,A·cm-2,5.27e-08,0.001204195,0.0012041950000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02377,P092,Y,"A: text/table, verified",icorr,A·cm-2,3.43e-08,0.000783755,0.000783755,consistent,22.85 times current density in mA/cm2,1.0
+R02378,P092,Y,"A: text/table, verified",icorr,A·cm-2,3.02e-08,0.00069007,0.00069007,consistent,22.85 times current density in mA/cm2,1.0
+R02423,P092,Y,"A: text/table, verified",icorr,A·cm-2,8.9e-07,0.0203365,0.0203365,consistent,22.85 times current density in mA/cm2,1.0
+R02424,P092,Y,"A: text/table, verified",icorr,A·cm-2,3.12e-08,0.00071292,0.00071292,consistent,22.85 times current density in mA/cm2,1.0
+R02425,P092,N (interlayer/other only),"A: text/table, verified",icorr,A·cm-2,0.000114,2.6049,2.6049,consistent,22.85 times current density in mA/cm2,1.0
+R02426,P092,N (interlayer/other only),"A: text/table, verified",icorr,A·cm-2,4.49e-05,1.025965,1.025965,consistent,22.85 times current density in mA/cm2,1.0
+R02427,P092,Y,"A: text/table, verified",icorr,A·cm-2,4.07e-06,0.0929995,0.0929995,consistent,22.85 times current density in mA/cm2,1.0
+R02442,P094,bare,"A: text/table, verified",H2_rate,mL/(cm2·h),0.00175,0.095718,0.095718,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R02443,P094,bare,"A: text/table, verified",CR_from_H2,mm/year,0.09,0.09,0.09,consistent,Reported linear corrosion rate in mm/y,1.0
+R02444,P094,N (interlayer/other only),"A: text/table, verified",H2_rate,mL/(cm2·h),0.00359,0.19635864,0.19635863999999997,consistent,Hourly hydrogen flux multiplied by 24 before conversion,0.9999999999999999
+R02445,P094,N (interlayer/other only),"A: text/table, verified",CR_from_H2,mm/year,0.18,0.18,0.18,consistent,Reported linear corrosion rate in mm/y,1.0
+R02446,P094,Y,"A: text/table, verified",CR_from_H2,mm/year,0.08,0.08,0.08,consistent,Reported linear corrosion rate in mm/y,1.0
+R02447,P094,Y,"A: text/table, verified",CR_from_H2,µm/year,80.0,0.08,0.08,consistent,Micrometres per year divided by 1000,1.0
+R02490,P096,bare,"A: text/table, verified",icorr,uA/cm2,151.1,3.452635,3.452635,consistent,22.85 times current density in mA/cm2,1.0
+R02491,P096,bare,"A: text/table, verified",icorr,uA/cm2,222.5,5.084125,5.084125,consistent,22.85 times current density in mA/cm2,1.0
+R02492,P096,Y,"A: text/table, verified",icorr,uA/cm2,22.09,0.5047565,0.5047565,consistent,22.85 times current density in mA/cm2,1.0
+R02496,P096,bare,"A: text/table, verified",CR_from_PDP,mm/year,3.46,3.46,3.46,consistent,Reported linear corrosion rate in mm/y,1.0
+R02497,P096,bare,"A: text/table, verified",CR_from_PDP,mm/year,5.09,5.09,5.09,consistent,Reported linear corrosion rate in mm/y,1.0
+R02498,P096,Y,"A: text/table, verified",CR_from_PDP,mm/year,0.51,0.51,0.51,consistent,Reported linear corrosion rate in mm/y,1.0
+R02499,P096,bare,"A: text/table, verified",H2_rate,mL/cm2/h,0.1,5.4696,5.4696,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R02500,P096,bare,"A: text/table, verified",H2_rate,mL/cm2/h,3.0,164.088,164.088,consistent,Hourly hydrogen flux multiplied by 24 before conversion,1.0
+R02503,P097,N (interlayer/other only),"A: text/table, verified",icorr,uA/cm2,4.16,0.095056,0.09505600000000002,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02504,P097,Y,"A: text/table, verified",icorr,uA/cm2,1.25,0.0285625,0.0285625,consistent,22.85 times current density in mA/cm2,1.0
+R02505,P097,Y,"A: text/table, verified",icorr,uA/cm2,0.52,0.011882,0.011882000000000002,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02514,P097,N (interlayer/other only),"A: text/table, verified",CR_from_mass_loss,mg/cm2/day,0.77,1.617,1.6170000000000002,consistent,Daily area-normalized mass loss converted with factor 2.10,1.0000000000000002
+R02515,P097,Y,"A: text/table, verified",CR_from_mass_loss,mg/cm2/day,0.47,0.987,0.987,consistent,Daily area-normalized mass loss converted with factor 2.10,1.0
+R02516,P097,Y,"A: text/table, verified",CR_from_mass_loss,mg/cm2/day,0.36,0.756,0.756,consistent,Daily area-normalized mass loss converted with factor 2.10,1.0
+R02517,P097,N (interlayer/other only),"A: text/table, verified",CR_from_mass_loss,mg/cm2/day,0.57,1.197,1.1969999999999998,consistent,Daily area-normalized mass loss converted with factor 2.10,0.9999999999999998
+R02544,P099,bare,"A: text/table, verified",other_CR,mm y-1,8.56,8.56,8.56,consistent,Reported linear corrosion rate in mm/y,1.0
+R02545,P099,N (interlayer/other only),"A: text/table, verified",other_CR,mm y-1,2.24,2.24,2.24,consistent,Reported linear corrosion rate in mm/y,1.0
+R02546,P099,Y,"A: text/table, verified",other_CR,mm y-1,0.07,0.07,0.07,consistent,Reported linear corrosion rate in mm/y,1.0
+R02547,P099,Y,"A: text/table, verified",other_CR,mm y-1,0.06,0.06,0.06,consistent,Reported linear corrosion rate in mm/y,1.0
+R02572,P100,Y,"A: text/table, verified",icorr,uA/cm2,0.05,0.0011425,0.0011425,consistent,22.85 times current density in mA/cm2,1.0
+R02573,P100,Y,"A: text/table, verified",icorr,uA/cm2,0.11,0.0025135,0.0025135,consistent,22.85 times current density in mA/cm2,1.0
+R02574,P100,Y,"A: text/table, verified",icorr,uA/cm2,0.13,0.0029705,0.0029705000000000005,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02584,P101,bare,"A: text/table, verified",CR_from_mass_loss,mg cm-1 day-1,0.54,1.134,,unit requires review,,
+R02585,P101,Y,"A: text/table, verified",CR_from_mass_loss,mg cm-1 day-1,0.36,0.756,,unit requires review,,
+R02586,P101,Y,"A: text/table, verified",CR_from_mass_loss,mg cm-1 day-1,0.3,0.63,,unit requires review,,
+R02587,P101,Y,"A: text/table, verified",CR_from_mass_loss,mg cm-1 day-1,0.27,0.5670000000000001,,unit requires review,,
+R02613,P103,bare,"A: text/table, verified",icorr,A/cm2,3.755e-06,0.08580175,0.08580175000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02614,P103,N (interlayer/other only),"A: text/table, verified",icorr,A/cm2,1.073e-08,0.0002451805,0.0002451805,consistent,22.85 times current density in mA/cm2,1.0
+R02615,P103,Y,"A: text/table, verified",icorr,A/cm2,5.526e-09,0.0001262691,0.00012626910000000001,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02616,P103,Y,"A: text/table, verified",icorr,A/cm2,6.046e-09,0.0001381511,0.00013815110000000002,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02634,P104,bare,"A: text/table, verified",H2_cumulative,mL/cm2,4.5,1.537556221889055,1.5375562218890555,consistent,Cumulative hydrogen volume divided by reported duration,1.0000000000000002
+R02660,P105,bare,"A: text/table, verified",icorr,A/cm2,1.31e-05,0.299335,0.299335,consistent,22.85 times current density in mA/cm2,1.0
+R02661,P105,N (interlayer/other only),"A: text/table, verified",icorr,A/cm2,4.21e-06,0.0961985,0.0961985,consistent,22.85 times current density in mA/cm2,1.0
+R02662,P105,Y,"A: text/table, verified",icorr,A/cm2,1.38e-06,0.031533,0.031533,consistent,22.85 times current density in mA/cm2,1.0
+R02663,P105,Y,"A: text/table, verified",icorr,A/cm2,8.67e-08,0.001981095,0.0019810950000000004,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02664,P105,Y,"A: text/table, verified",icorr,A/cm2,1.32e-08,0.00030162,0.00030162000000000006,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02665,P105,Y,"A: text/table, verified",icorr,A/cm2,2.92e-09,6.6722e-05,6.6722e-05,consistent,22.85 times current density in mA/cm2,1.0
+R02666,P105,bare,"A: text/table, verified",CR_from_PDP,mm/y,0.297,0.297,0.297,consistent,Reported linear corrosion rate in mm/y,1.0
+R02667,P105,N (interlayer/other only),"A: text/table, verified",CR_from_PDP,mm/y,0.0361,0.0361,0.0361,consistent,Reported linear corrosion rate in mm/y,1.0
+R02668,P105,Y,"A: text/table, verified",CR_from_PDP,mm/y,0.0311,0.0311,0.0311,consistent,Reported linear corrosion rate in mm/y,1.0
+R02669,P105,Y,"A: text/table, verified",CR_from_PDP,mm/y,0.00196,0.00196,0.00196,consistent,Reported linear corrosion rate in mm/y,1.0
+R02670,P105,Y,"A: text/table, verified",CR_from_PDP,mm/y,0.000299,0.000299,0.000299,consistent,Reported linear corrosion rate in mm/y,1.0
+R02671,P105,Y,"A: text/table, verified",CR_from_PDP,mm/y,6.6e-05,6.6e-05,6.6e-05,consistent,Reported linear corrosion rate in mm/y,1.0
+R02699,P106,bare,"A: text/table, verified",icorr,A/cm2,4.26e-05,0.97341,0.97341,consistent,22.85 times current density in mA/cm2,1.0
+R02701,P106,bare,"A: text/table, verified",icorr,A/cm2,7.76e-05,1.77316,1.77316,consistent,22.85 times current density in mA/cm2,1.0
+R02703,P106,bare,"A: text/table, verified",icorr,A/cm2,9.55e-05,2.182175,2.182175,consistent,22.85 times current density in mA/cm2,1.0
+R02705,P106,Y,"A: text/table, verified",icorr,A/cm2,1.82e-06,0.041587,0.041587000000000006,consistent,22.85 times current density in mA/cm2,1.0000000000000002
+R02711,P106,bare,"A: text/table, verified",H2_cumulative,ml/cm2,127.0,20.67378571428571,20.673785714285714,consistent,Cumulative hydrogen volume divided by reported duration,1.0000000000000002
+R02712,P106,bare,"A: text/table, verified",H2_cumulative,ml/cm2,144.0,23.44114285714286,23.441142857142857,consistent,Cumulative hydrogen volume divided by reported duration,0.9999999999999999
+R02713,P106,bare,"A: text/table, verified",H2_cumulative,ml/cm2,160.0,26.04571428571429,26.045714285714286,consistent,Cumulative hydrogen volume divided by reported duration,0.9999999999999999
+R02714,P106,Y,"A: text/table, verified",H2_cumulative,ml/cm2,38.0,6.185857142857143,6.185857142857143,consistent,Cumulative hydrogen volume divided by reported duration,1.0
+NEW0002,EXT001,N,A: direct primary text/table; AI checked; human audit pending,icorr,uA/cm2,2.04,,0.04661400000000001,arithmetic corrected,22.85 times current density in mA/cm2,
+NEW0003,EXT001,N,A: direct primary text/table; AI checked; human audit pending,H2_cumulative,mL,1.435,,,unit requires review,,
+NEW0004,EXT001,N,A: direct primary text/table; AI checked; human audit pending,mass_loss_pct,%,30.504,,,unit requires review,,
+NEW0006,EXT001,Y,A: direct primary text/table; AI checked; human audit pending,icorr,nA/cm2,949.92,,,unit requires review,22.85 times current density in mA/cm2,
+NEW0007,EXT001,Y,A: direct primary text/table; AI checked; human audit pending,H2_cumulative,mL,0.3,,,unit requires review,,
+NEW0008,EXT001,Y,A: direct primary text/table; AI checked; human audit pending,mass_loss_pct,%,11.801,,,unit requires review,,
+NEW0010,EXT001,Y,A: direct primary text/table; AI checked; human audit pending,icorr,nA/cm2,594.36,,,unit requires review,22.85 times current density in mA/cm2,
+NEW0011,EXT001,Y,A: direct primary text/table; AI checked; human audit pending,H2_cumulative,mL,0.235,,,unit requires review,,
+NEW0012,EXT001,Y,A: direct primary text/table; AI checked; human audit pending,mass_loss_pct,%,3.922,,,unit requires review,,
+NEW0061,EXT003,N,A: direct primary text/table; AI checked; human audit pending,icorr,A/cm2,0.0001528,,3.49148,arithmetic corrected,22.85 times current density in mA/cm2,
+NEW0062,EXT003,Y,A: direct primary text/table; AI checked; human audit pending,icorr,A/cm2,3.605e-05,,0.8237425,arithmetic corrected,22.85 times current density in mA/cm2,
+NEW0063,EXT003,Y,A: direct primary text/table; AI checked; human audit pending,icorr,A/cm2,6.543e-06,,0.14950755000000002,arithmetic corrected,22.85 times current density in mA/cm2,
+NEW0064,EXT003,Y,A: direct primary text/table; AI checked; human audit pending,icorr,A/cm2,2.275e-07,,0.005198375000000001,arithmetic corrected,22.85 times current density in mA/cm2,
+NEW0065,EXT004,N,A: direct primary text/table; AI checked; human audit pending,mass_loss_pct,%,21.2,,,unit requires review,,
+NEW0066,EXT004,N,A: direct primary text/table; AI checked; human audit pending,mass_loss_pct,%,13.6,,,unit requires review,,
+NEW0067,EXT004,Y,A: direct primary text/table; AI checked; human audit pending,mass_loss_pct,%,4.5,,,unit requires review,,
+NEW0071,EXT005,N,A: direct primary text/table; AI checked; human audit pending,CR_from_mass_loss,mm/year,2.1,,2.1,arithmetic corrected,Reported linear corrosion rate in mm/y,
+NEW0072,EXT005,Y,A: direct primary text/table; AI checked; human audit pending,CR_from_mass_loss,mm/year,1.25,,1.25,arithmetic corrected,Reported linear corrosion rate in mm/y,
+NEW0073,EXT005,Y,A: direct primary text/table; AI checked; human audit pending,CR_from_mass_loss,mm/year,0.73,,0.73,arithmetic corrected,Reported linear corrosion rate in mm/y,
+NEW0076,EXT006,N,A: direct primary text/table; AI checked; human audit pending,icorr,A/cm2,0.0343,,783.755,arithmetic corrected,22.85 times current density in mA/cm2,
+NEW0079,EXT006,N,A: direct primary text/table; AI checked; human audit pending,icorr,A/cm2,0.0299,,683.215,arithmetic corrected,22.85 times current density in mA/cm2,
+NEW0082,EXT006,Y,A: direct primary text/table; AI checked; human audit pending,icorr,A/cm2,0.00174,,39.759,arithmetic corrected,22.85 times current density in mA/cm2,
+NEW0085,EXT006,Y,A: direct primary text/table; AI checked; human audit pending,icorr,A/cm2,0.0214,,488.99,arithmetic corrected,22.85 times current density in mA/cm2,

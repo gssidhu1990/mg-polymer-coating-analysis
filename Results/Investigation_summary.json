@@ -1,0 +1,16 @@
+{
+  "Raw_records": 2863,
+  "Raw_studies": 118,
+  "New_primary_studies": 3,
+  "New_raw_measurements": 32,
+  "Checked_cross_assay_cases": 5,
+  "Checked_cross_assay_studies": 3,
+  "Expanded_candidate_cases": 8,
+  "Expanded_candidate_studies": 6,
+  "Audit_field_changes": 95,
+  "Audit_affected_records": 37,
+  "P095_excluded": true,
+  "High_impact_novelty": "Not established: narrow quantitative contribution remains exploratory; no new mechanism, general transfer law or validated clinical coating selector.",
+  "User_needs_to_rerun": false,
+  "Reason": "Evidence synthesis already executed; corrected ML replication has a separate execution record."
+}

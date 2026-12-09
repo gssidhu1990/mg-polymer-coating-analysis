@@ -1,0 +1,12 @@
+Paper_ID,System,Exclusion_reason,Detail
+P025,CA/PEI hydrogen endpoint,"Upper bound, not point estimate",H2 coated <8 mL/cm2; legacy 8 must not be treated as mean. Neither exact gap nor sign follows from this bound alone.
+P037,PAA/GS/HAp hydrogen endpoint,Unresolved duration,Legacy 160 days inconsistent with other extracted axis timings near 160 h; no guessed repair.
+P049,PCL and nFHA/PCL,Bare control D-tier,Do not promote unverified 1.27 mL/cm2/day control to primary evidence.
+P055,HA/TiO2/PLA,Hydrogen value D-tier,Do not use extreme protection discrepancy based on an unverified endpoint.
+P057,PLA/PCL with and without stearic acid,Primary table/time recheck unavailable,Ranking reversal candidates depend on this study; 20.9 versus 21 d not silently merged.
+P083,Chitosan-containing coatings,Fixed-applied-potential current,Four currents measured at -1.2 V are not corrosion-current estimates; H2 alone remains a different endpoint.
+EXT001,PCL and PCL/OHF,Early electrochemical context missing,Later HBSS immersion conditions cannot be copied to EIS/PDP.
+EXT002,3D-printed PLA,Damaged-versus-intact mismatch,Scratched weight-loss specimens differ from intact polarization specimens; old test remains untouched.
+EXT007,PEO/PCL,Duration below threshold,"Hydrogen test reaches 144 h (6 d), below declared 7-day threshold; no curve digitization performed."
+EXT009,PHB/PLA protein series,No Tafel icorr,Applied +0.25 V chronoamperometry is not corrosion current; use published environment boundary case only.
+EXT010,PEI/Si/HA spray and one-pot,Conflicting test conditions,Methods: 7 d at 37 C; Results: 13 d at room temperature. Raw numbers preserved; timed cross-assay comparison quarantined.

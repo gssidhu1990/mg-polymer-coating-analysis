@@ -1,0 +1,28 @@
+{
+  "version": "Mg-protection-transfer-investigation-1.0",
+  "date": "2026-12-07",
+  "design": "Retrospective exploratory analysis of published numerical evidence; prior manuscript results and broad endpoint counts were already inspected. This is not preregistration or independent prospective confirmation.",
+  "purpose": "Determine whether coating-specific protection transfers across measurements or exposure periods, and whether a defensible additional materials contribution is supported.",
+  "primary_question": "Within the same reported coated system and compatible bare-control context, how does polarization-based protection compare with hydrogen-evolution-based protection after at least seven days?",
+  "primary_effect": "log10(RF_polarization / RF_H2), averaged over coating cases within each study, then equally across studies. Positive means a larger protection factor from polarization; it does not identify either assay as ground truth or establish durability loss.",
+  "strict_temporal_set": "Requires primary-source-confirmed electrochemical pre-immersion duration at most one day and documented later H2 duration at least seven days. Unknown times and inherited zero placeholders cannot qualify as known zero.",
+  "companion_assay_comparison": "Source-confirmed polarization assay versus later H2, with unspecified polarization time explicitly retained as missing. This is an assay comparison and cannot establish an early-to-later temporal claim.",
+  "secondary_analyses": [
+    "Polarization versus mass-loss protection, kept separate from H2.",
+    "Within-assay, within-coating protection at first and last documented positive immersion durations; cumulative quantities and rates remain distinct.",
+    "Within-study coating order agreement between assays, conditional on compatible conditions and endpoint times; shared controls and repeated pairs do not count as independent studies."
+  ],
+  "matching": "Require study, source sample label, substrate, medium and source-supported geometry/endpoint basis for each bare/coated ratio. Mutually reported temperature, initial pH, buffer and volume-to-area must be compatible. Missing fields are flagged, not assumed verified. Do not pair different stimuli or damage protocols.",
+  "selection_rules": "Use the earliest eligible polarization assay and latest eligible H2 endpoint per case for the primary comparison. Retain selection logs. Earliest eligible later endpoint and a minimum fourteen-day threshold are declared sensitivities. Do not choose endpoint times or source studies to favor an effect.",
+  "units": "Use within-endpoint ratios in identical units where matched geometry is source-supported; absolute-rate conversion is unnecessary. No guessed area, no conversion of total mL or percent loss to mm/year without support. Keep fitted EIS branches separate; source Rct is not automatically Rp.",
+  "evidence_quality": "Primary collection uses unflagged A/B numeric evidence. Medium-confidence figure reads (C) are a separate exploratory sensitivity; D/E and unresolved conflicts are excluded. A record may enter a source-rechecked set only after its numerical value and specific context are verified against the primary paper; do not upgrade unrelated fields or records.",
+  "statistics": "Coating cases and shared bare controls are clustered by study. Equal-study summaries and leave-one-study-out effects. Exploratory whole-study percentile bootstrap intervals only with at least five studies; below that, report individual values without population inference. Exact study-sign tests only with at least five nonzero study effects. Secondary endpoint tests, if calculated, are Holm-adjusted within their family.",
+  "exclusions": "P095 and its DOI alias, small-polyol-only comparators, mismatched samples, nonpolymer coated outcomes, unresolved unit or source contradictions, and incompatible damage/stimulus contexts.",
+  "source_review": "Check primary papers supplying matched cross-assay effects or critical ranking reversals. Preserve original values and every field-specific correction with locator and reason. AI checks do not constitute independent human adjudication.",
+  "machine_learning": "Do not alter, refit or select models using the two previously evaluated literature studies. Preserve frozen model SHA256 23a78b1c81357bf62a591f0c644b5ab099a94a04ca626971bef6cefab38c62df and retain unfavorable external results.",
+  "claim_limits": "A large dataset, a new model label, source errors, or an isolated example do not establish high-impact novelty. Compare with primary prior work; report an unsupported or heterogeneous result explicitly. No new laboratory experiments, coating mechanism, clinical validation or acceptance guarantee is implied.",
+  "Amendment_1": {
+    "Timing": "After data inventory, source correction and overall corrected-CV results; before inspection of assay-stratified predictive metrics.",
+    "Analysis": "Descriptive endpoint-family breakdown of existing held-study-out predictions. No refitting or model selection by subgroup. Report all models and subgroup sizes. Nominal conditional study-bootstrap intervals only; no confirmatory subgroup test."
+  }
+}
