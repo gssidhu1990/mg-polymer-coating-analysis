@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+_mpl_transfer/
+Figures/
+Results/**/figures/
+Results/**/models/
+*.pkl
+*.joblib
+*.zip
